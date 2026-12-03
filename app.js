@@ -6,6 +6,7 @@
 const APPS = [
   {
     key: "vault",
+    page: "/aj-vault/",
     name: "AJ Vault",
     color: "linear-gradient(135deg,#0ea5e9,#6366f1)",
     icon: "lock",
@@ -55,9 +56,10 @@ function render(lang){
     <article class="app">
       <div class="app-top">
         <div class="app-icon" style="background:${a.color}">${ICONS[a.icon]}</div>
-        <div><h3><bdi>${a.name}</bdi></h3><div class="tag">${t(a.key+"_tag")}</div></div>
+        <div><h3><bdi>${a.page?`<a href="${a.page}">${a.name}</a>`:a.name}</bdi></h3><div class="tag">${t(a.key+"_tag")}</div></div>
       </div>
       <p>${t(a.key+"_desc")}</p>
+      ${a.page?`<a class="more" href="${a.page}">${t("learn_more")}</a>`:""}
       <div class="region">${t(a.key+"_region")}</div>
       <ul class="features">${t(a.key+"_f").map(f=>`<li>${f}</li>`).join("")}</ul>
       <div class="stores">

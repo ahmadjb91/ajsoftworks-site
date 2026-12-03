@@ -1,6 +1,7 @@
 /* All site texts, per language. Edit the wording here. */
 const I18N = {
 en: {
+  learn_more: "Learn more →",
   follow: "Follow us",
   title: "AJ Softworks — Simple, private, useful apps",
   nav_apps: "Apps", nav_about: "About", nav_contact: "Contact",
@@ -31,6 +32,7 @@ en: {
   mainu_f: ["A new question every day", "Play with groups of 3 or more", "Fun challenges: “How well do you know me?” and Friend Match", "Available in 7 languages"]
 },
 he: {
+  learn_more: "למידע נוסף ←",
   follow: "עקבו אחרינו",
   title: "AJ Softworks — אפליקציות פשוטות, פרטיות ושימושיות",
   nav_apps: "אפליקציות", nav_about: "אודות", nav_contact: "צור קשר",
@@ -61,6 +63,7 @@ he: {
   mainu_f: ["שאלה חדשה כל יום", "משחקים בקבוצה של 3 ומעלה", "אתגרים מהנים: \"כמה אתה מכיר אותי?\" ו־Friend Match", "זמין ב־7 שפות"]
 },
 ar: {
+  learn_more: "اعرف المزيد ←",
   follow: "تابعونا",
   title: "AJ Softworks — تطبيقات بسيطة وخاصة ومفيدة",
   nav_apps: "التطبيقات", nav_about: "من نحن", nav_contact: "تواصل معنا",
@@ -91,6 +94,7 @@ ar: {
   mainu_f: ["سؤال جديد كل يوم", "العب مع مجموعة من 3 أشخاص أو أكثر", "تحديات ممتعة: \"كم تعرفني؟\" و Friend Match", "متوفر بـ 7 لغات"]
 },
 es: {
+  learn_more: "Más información →",
   follow: "Síguenos",
   title: "AJ Softworks — Apps sencillas, privadas y útiles",
   nav_apps: "Apps", nav_about: "Nosotros", nav_contact: "Contacto",
@@ -121,6 +125,7 @@ es: {
   mainu_f: ["Una pregunta nueva cada día", "Juega en grupos de 3 o más", "Retos divertidos: “¿Cuánto me conoces?” y Friend Match", "Disponible en 7 idiomas"]
 },
 fr: {
+  learn_more: "En savoir plus →",
   follow: "Suivez-nous",
   title: "AJ Softworks — Des applications simples, privées et utiles",
   nav_apps: "Applications", nav_about: "À propos", nav_contact: "Contact",
@@ -151,6 +156,7 @@ fr: {
   mainu_f: ["Une nouvelle question chaque jour", "Jouez à partir de 3 personnes", "Défis amusants : « Me connais-tu vraiment ? » et Friend Match", "Disponible en 7 langues"]
 },
 de: {
+  learn_more: "Mehr erfahren →",
   follow: "Folge uns",
   title: "AJ Softworks — Einfache, private und nützliche Apps",
   nav_apps: "Apps", nav_about: "Über uns", nav_contact: "Kontakt",
@@ -181,6 +187,7 @@ de: {
   mainu_f: ["Jeden Tag eine neue Frage", "Spielbar ab 3 Personen", "Lustige Challenges: „Wie gut kennst du mich?“ und Friend Match", "In 7 Sprachen verfügbar"]
 },
 ru: {
+  learn_more: "Подробнее →",
   follow: "Подписывайтесь на нас",
   title: "AJ Softworks — Простые, приватные и полезные приложения",
   nav_apps: "Приложения", nav_about: "О нас", nav_contact: "Контакты",
@@ -211,6 +218,7 @@ ru: {
   mainu_f: ["Каждый день новый вопрос", "Играйте компанией от 3 человек", "Весёлые испытания: «Насколько хорошо ты меня знаешь?» и Friend Match", "Доступно на 7 языках"]
 },
 tr: {
+  learn_more: "Daha fazla bilgi →",
   follow: "Bizi takip edin",
   title: "AJ Softworks — Sade, gizliliğe saygılı ve kullanışlı uygulamalar",
   nav_apps: "Uygulamalar", nav_about: "Hakkımızda", nav_contact: "İletişim",
@@ -241,6 +249,7 @@ tr: {
   mainu_f: ["Her gün yeni bir soru", "3 veya daha fazla kişilik gruplarla oynayın", "Eğlenceli meydan okumalar: “Beni ne kadar tanıyorsun?” ve Friend Match", "7 dilde"]
 },
 pt: {
+  learn_more: "Saiba mais →",
   follow: "Siga-nos",
   title: "AJ Softworks — Apps simples, privados e úteis",
   nav_apps: "Apps", nav_about: "Sobre", nav_contact: "Contato",
@@ -271,6 +280,7 @@ pt: {
   mainu_f: ["Uma pergunta nova todo dia", "Jogue em grupos de 3 ou mais", "Desafios divertidos: “Quanto você me conhece?” e Friend Match", "Disponível em 7 idiomas"]
 },
 zh: {
+  learn_more: "了解更多 →",
   follow: "关注我们",
   title: "AJ Softworks — 简单、私密、实用的应用",
   nav_apps: "应用", nav_about: "关于", nav_contact: "联系我们",
