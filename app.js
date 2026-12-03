@@ -15,6 +15,7 @@ const APPS = [
   },
   {
     key: "mainu",
+    page: "/mainu/",
     name: "Mainu",
     color: "linear-gradient(135deg,#f59e0b,#ec4899)",
     icon: "users",
