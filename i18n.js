@@ -1,6 +1,7 @@
 /* All site texts, per language. Edit the wording here. */
 const I18N = {
 en: {
+  nav_shop: "Shop", shop_h: "Our design shop", shop_p: "Original designs by AJ Softworks on T-shirts, stickers, mugs, hoodies and more.", shop_btn: "Visit our shop on Redbubble →", shop_note: "Printed and shipped worldwide by Redbubble.",
   learn_more: "Learn more →",
   follow: "Follow us",
   title: "AJ Softworks — Simple, private, useful apps",
@@ -32,6 +33,7 @@ en: {
   mainu_f: ["A new question every day", "Play with groups of 3 or more", "Fun challenges: “How well do you know me?” and Friend Match", "Available in 7 languages"]
 },
 he: {
+  nav_shop: "חנות", shop_h: "חנות העיצובים שלנו", shop_p: "עיצובים מקוריים של AJ Softworks על חולצות, מדבקות, ספלים, קפוצ׳ונים ועוד.", shop_btn: "לחנות שלנו ב-Redbubble ←", shop_note: "ההדפסה והמשלוח לכל העולם מתבצעים על ידי Redbubble.",
   learn_more: "למידע נוסף ←",
   follow: "עקבו אחרינו",
   title: "AJ Softworks — אפליקציות פשוטות, פרטיות ושימושיות",
@@ -63,6 +65,7 @@ he: {
   mainu_f: ["שאלה חדשה כל יום", "משחקים בקבוצה של 3 ומעלה", "אתגרים מהנים: \"כמה אתה מכיר אותי?\" ו־Friend Match", "זמין ב־7 שפות"]
 },
 ar: {
+  nav_shop: "المتجر", shop_h: "متجر التصاميم", shop_p: "تصاميم أصلية من AJ Softworks على القمصان والملصقات والأكواب والهوديز والمزيد.", shop_btn: "زوروا متجرنا على Redbubble ←", shop_note: "الطباعة والشحن لجميع أنحاء العالم عبر Redbubble.",
   learn_more: "اعرف المزيد ←",
   follow: "تابعونا",
   title: "AJ Softworks — تطبيقات بسيطة وخاصة ومفيدة",
@@ -94,6 +97,7 @@ ar: {
   mainu_f: ["سؤال جديد كل يوم", "العب مع مجموعة من 3 أشخاص أو أكثر", "تحديات ممتعة: \"كم تعرفني؟\" و Friend Match", "متوفر بـ 7 لغات"]
 },
 es: {
+  nav_shop: "Tienda", shop_h: "Nuestra tienda de diseños", shop_p: "Diseños originales de AJ Softworks en camisetas, pegatinas, tazas, sudaderas y más.", shop_btn: "Visita nuestra tienda en Redbubble →", shop_note: "Impreso y enviado a todo el mundo por Redbubble.",
   learn_more: "Más información →",
   follow: "Síguenos",
   title: "AJ Softworks — Apps sencillas, privadas y útiles",
@@ -125,6 +129,7 @@ es: {
   mainu_f: ["Una pregunta nueva cada día", "Juega en grupos de 3 o más", "Retos divertidos: “¿Cuánto me conoces?” y Friend Match", "Disponible en 7 idiomas"]
 },
 fr: {
+  nav_shop: "Boutique", shop_h: "Notre boutique de designs", shop_p: "Des designs originaux d’AJ Softworks sur t-shirts, stickers, mugs, sweats et plus.", shop_btn: "Visitez notre boutique sur Redbubble →", shop_note: "Imprimé et expédié dans le monde entier par Redbubble.",
   learn_more: "En savoir plus →",
   follow: "Suivez-nous",
   title: "AJ Softworks — Des applications simples, privées et utiles",
@@ -156,6 +161,7 @@ fr: {
   mainu_f: ["Une nouvelle question chaque jour", "Jouez à partir de 3 personnes", "Défis amusants : « Me connais-tu vraiment ? » et Friend Match", "Disponible en 7 langues"]
 },
 de: {
+  nav_shop: "Shop", shop_h: "Unser Design-Shop", shop_p: "Originelle Designs von AJ Softworks auf T-Shirts, Stickern, Tassen, Hoodies und mehr.", shop_btn: "Zu unserem Shop auf Redbubble →", shop_note: "Gedruckt und weltweit versendet von Redbubble.",
   learn_more: "Mehr erfahren →",
   follow: "Folge uns",
   title: "AJ Softworks — Einfache, private und nützliche Apps",
@@ -187,6 +193,7 @@ de: {
   mainu_f: ["Jeden Tag eine neue Frage", "Spielbar ab 3 Personen", "Lustige Challenges: „Wie gut kennst du mich?“ und Friend Match", "In 7 Sprachen verfügbar"]
 },
 ru: {
+  nav_shop: "Магазин", shop_h: "Наш магазин дизайнов", shop_p: "Оригинальные дизайны AJ Softworks на футболках, стикерах, кружках, худи и не только.", shop_btn: "Перейти в наш магазин на Redbubble →", shop_note: "Печать и доставка по всему миру — Redbubble.",
   learn_more: "Подробнее →",
   follow: "Подписывайтесь на нас",
   title: "AJ Softworks — Простые, приватные и полезные приложения",
@@ -218,6 +225,7 @@ ru: {
   mainu_f: ["Каждый день новый вопрос", "Играйте компанией от 3 человек", "Весёлые испытания: «Насколько хорошо ты меня знаешь?» и Friend Match", "Доступно на 7 языках"]
 },
 tr: {
+  nav_shop: "Mağaza", shop_h: "Tasarım mağazamız", shop_p: "AJ Softworks’ün özgün tasarımları tişört, çıkartma, kupa, kapüşonlu ve daha fazlasında.", shop_btn: "Redbubble mağazamızı ziyaret edin →", shop_note: "Redbubble tarafından basılır ve dünya çapında gönderilir.",
   learn_more: "Daha fazla bilgi →",
   follow: "Bizi takip edin",
   title: "AJ Softworks — Sade, gizliliğe saygılı ve kullanışlı uygulamalar",
@@ -249,6 +257,7 @@ tr: {
   mainu_f: ["Her gün yeni bir soru", "3 veya daha fazla kişilik gruplarla oynayın", "Eğlenceli meydan okumalar: “Beni ne kadar tanıyorsun?” ve Friend Match", "7 dilde"]
 },
 pt: {
+  nav_shop: "Loja", shop_h: "Nossa loja de designs", shop_p: "Designs originais da AJ Softworks em camisetas, adesivos, canecas, moletons e mais.", shop_btn: "Visite nossa loja no Redbubble →", shop_note: "Impresso e enviado para todo o mundo pela Redbubble.",
   learn_more: "Saiba mais →",
   follow: "Siga-nos",
   title: "AJ Softworks — Apps simples, privados e úteis",
@@ -280,6 +289,7 @@ pt: {
   mainu_f: ["Uma pergunta nova todo dia", "Jogue em grupos de 3 ou mais", "Desafios divertidos: “Quanto você me conhece?” e Friend Match", "Disponível em 7 idiomas"]
 },
 zh: {
+  nav_shop: "商店", shop_h: "我们的设计商店", shop_p: "AJ Softworks 原创设计，印在 T 恤、贴纸、马克杯、连帽衫等商品上。", shop_btn: "前往我们的 Redbubble 商店 →", shop_note: "由 Redbubble 印制并配送至全球。",
   learn_more: "了解更多 →",
   follow: "关注我们",
   title: "AJ Softworks — 简单、私密、实用的应用",

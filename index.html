@@ -104,6 +104,16 @@
   .value h4{font-size:1.05rem;margin-bottom:6px}
   .value p{color:var(--muted);font-size:.93rem}
 
+
+  /* shop */
+  .shop-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;max-width:980px;margin:0 auto 34px}
+  .design{display:block;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--card);transition:transform .2s,border-color .2s}
+  .design:hover{transform:translateY(-4px);border-color:var(--accent)}
+  .design img{display:block;width:100%;height:auto;aspect-ratio:480/560;object-fit:cover}
+  .shop-cta{text-align:center}
+  .shop-cta .btn-primary{background:linear-gradient(90deg,var(--accent),var(--accent2));color:#fff}
+  .shop-note{color:var(--muted);font-size:.9rem;margin-top:14px}
+
   /* contact */
   .contact-box{max-width:680px;margin:0 auto;text-align:center;padding:52px 32px;border-radius:24px;border:1px solid var(--line);background:linear-gradient(160deg,rgba(62,200,196,.08),rgba(42,107,230,.08))}
   .contact-box h2{font-size:clamp(1.7rem,3.2vw,2.3rem);font-weight:800;letter-spacing:-.02em}
@@ -149,6 +159,7 @@
       <div class="nav-right">
         <div class="nav-links">
           <a href="#apps" data-i18n="nav_apps">Apps</a>
+          <a href="#shop" data-i18n="nav_shop">Shop</a>
           <a href="#about" data-i18n="nav_about">About</a>
           <a href="#contact" data-i18n="nav_contact">Contact</a>
         </div>
@@ -185,6 +196,27 @@
     </div>
   </section>
 
+  <section id="shop">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 data-i18n="shop_h">Our design shop</h2>
+        <p data-i18n="shop_p">Original designs by AJ Softworks on T-shirts, stickers, mugs, hoodies and more.</p>
+      </div>
+      <div class="shop-grid">
+        <a class="design" href="https://www.redbubble.com/shop/ap/186450119" target="_blank" rel="noopener" title="ICU Nurse Keeping Hearts Beating"><img src="shop/icu_nurse_keeping_hearts_beating.webp" alt="ICU Nurse Keeping Hearts Beating design by AJ Softworks" loading="lazy" width="480" height="560"></a>
+        <a class="design" href="https://www.redbubble.com/shop/ap/186450160" target="_blank" rel="noopener" title="Night Shift Nurse"><img src="shop/night_shift_nurse_caffeine.webp" alt="Night Shift Nurse design by AJ Softworks" loading="lazy" width="480" height="560"></a>
+        <a class="design" href="https://www.redbubble.com/shop/ap/186450217" target="_blank" rel="noopener" title="I Survived Nursing School"><img src="shop/nursing_school_survivor.webp" alt="I Survived Nursing School design by AJ Softworks" loading="lazy" width="480" height="560"></a>
+        <a class="design" href="https://www.redbubble.com/shop/ap/186450280" target="_blank" rel="noopener" title="Cat Hair Is My Glitter"><img src="shop/cat_hair_is_my_glitter.webp" alt="Cat Hair Is My Glitter design by AJ Softworks" loading="lazy" width="480" height="560"></a>
+        <a class="design" href="https://www.redbubble.com/shop/ap/186450303" target="_blank" rel="noopener" title="My Therapist Has Four Legs and a Tail"><img src="shop/therapist_four_legs_tail.webp" alt="My Therapist Has Four Legs and a Tail design by AJ Softworks" loading="lazy" width="480" height="560"></a>
+        <a class="design" href="https://www.redbubble.com/shop/ap/186450324" target="_blank" rel="noopener" title="Coffee First Adulting Later"><img src="shop/coffee_first_adulting_later.webp" alt="Coffee First Adulting Later design by AJ Softworks" loading="lazy" width="480" height="560"></a>
+      </div>
+      <div class="shop-cta">
+        <a class="btn btn-primary" href="https://www.redbubble.com/people/pastimemastery/shop" target="_blank" rel="noopener" data-i18n="shop_btn">Visit our shop on Redbubble →</a>
+        <p class="shop-note" data-i18n="shop_note">Printed and shipped worldwide by Redbubble.</p>
+      </div>
+    </div>
+  </section>
+
   <section id="about" class="about">
     <div class="wrap">
       <div class="section-head">
@@ -211,6 +243,7 @@
           <a href="https://www.facebook.com/AJSoftworks" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.4c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.2H7.3V14h2.8v8h3.4z"/></svg></a>
           <a href="https://www.instagram.com/ajsoftworks" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
           <a href="https://www.youtube.com/@AJSoftworks" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15V9l5.2 3L10 15z"/></svg></a>
+          <a href="https://www.redbubble.com/people/pastimemastery/shop" target="_blank" rel="noopener" aria-label="Shop on Redbubble" title="Shop on Redbubble"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg></a>
         </div>
       </div>
     </div>
@@ -237,12 +270,13 @@
           <a href="https://www.facebook.com/AJSoftworks" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.4c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.2H7.3V14h2.8v8h3.4z"/></svg></a>
           <a href="https://www.instagram.com/ajsoftworks" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
           <a href="https://www.youtube.com/@AJSoftworks" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15V9l5.2 3L10 15z"/></svg></a>
+          <a href="https://www.redbubble.com/people/pastimemastery/shop" target="_blank" rel="noopener" aria-label="Shop on Redbubble" title="Shop on Redbubble"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg></a>
         </div>
     <div class="foot-links" id="privacy-links"></div></div>
   </div>
 </footer>
 
-<script src="i18n.js?v=11"></script>
-<script src="app.js?v=11"></script>
+<script src="i18n.js?v=12"></script>
+<script src="app.js?v=12"></script>
 </body>
 </html>
