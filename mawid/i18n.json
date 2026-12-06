@@ -1,0 +1,303 @@
+{
+"en": {
+ "metaT": "Mawid – Appointment Booking App for Barbers, Salons & Trainers",
+ "metaD": "Mawid is a free appointment booking app for clients and a smart calendar for barbers, hair salons, beauticians, nail artists, personal trainers and spas. Book in one tap, 24/7. iPhone & Android, 7 languages.",
+ "h1a": "Online booking for", "h1b": "barbers, salons & trainers",
+ "sub": "Clients book in one tap, 24/7. You keep working while your calendar fills itself — no more calls and messages.",
+ "appstore": "Download on the", "play": "Get it on",
+ "free": "Free for clients · 14-day free trial for businesses · 7 languages · Available worldwide",
+ "cliT": "For clients",
+ "cli": [
+  ["🔎", "Find your place", "Search by business name, owner, phone or city, or browse beauty, fitness and wellness."],
+  ["🗓️", "Pick a free time", "See every service with price and duration, choose one or more and only real free slots appear."],
+  ["🔔", "Get reminded", "A reminder a day before and 2 hours before. Cancel or rebook from \"My bookings\" in one tap."]
+ ],
+ "bizT": "For businesses",
+ "biz": [
+  ["⚡", "Ready in 3 minutes", "Ready-made services for every category — just pick and set your price, or add your own."],
+  ["📅", "Smart calendar", "New bookings appear instantly, with no overlaps and your expected income for the day."],
+  ["🔔", "Instant notifications", "Get notified the moment a client books. Clients are notified if a booking is cancelled."],
+  ["🕒", "Your hours, your rules", "Working days and hours, breaks, split days, days off and a holiday message."],
+  ["💺", "Several clients at once", "For salons with several chairs and for group classes."],
+  ["📊", "Monthly summary", "Income, no-shows, popular services and regular clients at a glance."],
+  ["🎨", "A beautiful business page", "Logo, cover photo, exact location, Waze and Google Maps, 7 themes and dark mode."],
+  ["🖨️", "Printable QR sign", "Put it at the counter — clients scan it and book straight away."],
+  ["🌍", "Works in your country", "Your own city, currency and time zone, in 7 languages."]
+ ],
+ "whoT": "Made for",
+ "who": ["Barbers", "Hair salons", "Beauticians", "Nail artists", "Lash & brow artists", "Personal trainers", "Pilates & yoga studios", "Massage therapists", "Spas"],
+ "shotsT": "A look inside",
+ "alts": ["Mawid client home screen – search barbers and salons near you", "Choosing services with price and duration", "Picking a free appointment time", "Business calendar with today's bookings and expected income", "Ready-made services for a barbershop", "Monthly income summary", "Choosing a theme for the business page"],
+ "priceT": "Simple pricing",
+ "price": [["Clients", "Always free. Book, cancel and rebook without paying anything."], ["Businesses", "Monthly or yearly subscription. The first 14 days are free, and you can cancel anytime."]],
+ "faqT": "Questions",
+ "faq": [
+  ["Is Mawid free?", "For clients, yes — always. Businesses get 14 days free, then a monthly or yearly subscription."],
+  ["Which businesses can use Mawid?", "Any business that works by appointment: barbers, hair salons, beauticians, nail and lash artists, personal trainers, pilates and yoga studios, massage therapists and spas."],
+  ["Does it work outside Israel?", "Yes. Mawid works worldwide, with cities, currency and time zone set by your country."],
+  ["Can clients book several services at once?", "Yes. They choose one or more services and Mawid shows only times that are really free for the full duration."],
+  ["Which languages are supported?", "English, Hebrew, Arabic, German, French, Spanish and Turkish."],
+  ["How do I delete my account?", "From the Profile screen in the app, at any time. Your data is deleted with it."]
+ ],
+ "ctaT": "Your next appointment is one tap away", "ctaS": "Download Mawid for free.",
+ "privacy": "Privacy", "contact": "Contact"
+},
+"he": {
+ "metaT": "Mawid – אפליקציה לזימון תורים לספרים, מכוני יופי ומאמנים",
+ "metaD": "Mawid היא אפליקציה חינמית לקביעת תורים ללקוחות ויומן חכם לספרים, מספרות, קוסמטיקאיות, מניקוריסטיות, מאמנים אישיים וספא. קובעים תור בלחיצה, 24/7. לאייפון ולאנדרואיד.",
+ "h1a": "זימון תורים אונליין", "h1b": "לספרים, מכוני יופי ומאמנים",
+ "sub": "הלקוחות קובעים תור בלחיצה, 24/7. אתם ממשיכים לעבוד והיומן מתמלא לבד, בלי טלפונים והודעות.",
+ "appstore": "להורדה ב-", "play": "להורדה ב-",
+ "free": "חינם ללקוחות · 14 ימי ניסיון חינם לעסקים · 7 שפות · זמין בכל העולם",
+ "cliT": "ללקוחות",
+ "cli": [
+  ["🔎", "מוצאים את העסק", "חיפוש לפי שם העסק, שם הבעלים, טלפון או עיר, או לפי קטגוריה: יופי, כושר ורווחה."],
+  ["🗓️", "בוחרים שעה פנויה", "רואים כל שירות עם מחיר ומשך, בוחרים אחד או כמה ומופיעות רק שעות פנויות באמת."],
+  ["🔔", "מקבלים תזכורת", "תזכורת יום לפני ושעתיים לפני. ביטול או קביעה מחדש מ\"התורים שלי\" בלחיצה."]
+ ],
+ "bizT": "לבעלי עסקים",
+ "biz": [
+  ["⚡", "מוכן ב-3 דקות", "שירותים מוכנים לכל קטגוריה, רק בוחרים וקובעים מחיר, או מוסיפים שירות משלכם."],
+  ["📅", "יומן חכם", "תורים חדשים מופיעים מיד, בלי חפיפות, עם ההכנסה הצפויה להיום."],
+  ["🔔", "התראות מיידיות", "התראה ברגע שלקוח קובע תור. הלקוח מקבל התראה אם התור בוטל."],
+  ["🕒", "השעות שלכם, הכללים שלכם", "ימי ושעות עבודה, הפסקות, יום מפוצל, ימי חופש והודעת חופשה."],
+  ["💺", "כמה לקוחות במקביל", "למספרות עם כמה כיסאות ולשיעורים קבוצתיים."],
+  ["📊", "סיכום חודשי", "הכנסות, אי-הגעות, שירותים מובילים ולקוחות קבועים במבט אחד."],
+  ["🎨", "דף עסק מעוצב", "לוגו, תמונת כיסוי, מיקום מדויק, Waze ו-Google Maps, 7 ערכות נושא ומצב כהה."],
+  ["🖨️", "שלט QR להדפסה", "שמים בדלפק, הלקוחות סורקים וקובעים תור מיד."],
+  ["🌍", "עובד במדינה שלכם", "העיר, המטבע ואזור הזמן שלכם, ב-7 שפות."]
+ ],
+ "whoT": "מתאים ל",
+ "who": ["ספרים", "מספרות", "קוסמטיקאיות", "מניקוריסטיות", "ריסים וגבות", "מאמנים אישיים", "סטודיו לפילאטיס ויוגה", "מעסים", "ספא"],
+ "shotsT": "הצצה לאפליקציה",
+ "alts": ["מסך הבית של Mawid ללקוח – חיפוש ספרים ומספרות", "בחירת שירותים עם מחיר ומשך", "בחירת שעה פנויה לתור", "יומן העסק עם התורים של היום וההכנסה הצפויה", "שירותים מוכנים למספרה", "סיכום הכנסות חודשי", "בחירת ערכת נושא לדף העסק"],
+ "priceT": "תמחור פשוט",
+ "price": [["לקוחות", "תמיד בחינם. קובעים, מבטלים וקובעים מחדש בלי לשלם כלום."], ["עסקים", "מנוי חודשי או שנתי. 14 הימים הראשונים בחינם, ואפשר לבטל בכל זמן."]],
+ "faqT": "שאלות",
+ "faq": [
+  ["Mawid בחינם?", "ללקוחות כן, תמיד. עסקים מקבלים 14 ימים בחינם ואחר כך מנוי חודשי או שנתי."],
+  ["אילו עסקים יכולים להשתמש ב-Mawid?", "כל עסק שעובד בתורים: ספרים, מספרות, קוסמטיקאיות, מניקור וריסים, מאמנים אישיים, סטודיו לפילאטיס ויוגה, מעסים וספא."],
+  ["זה עובד גם מחוץ לישראל?", "כן. Mawid עובדת בכל העולם, עם ערים, מטבע ואזור זמן לפי המדינה שלכם."],
+  ["אפשר לקבוע כמה שירותים יחד?", "כן. בוחרים שירות אחד או כמה, ו-Mawid מציגה רק שעות שפנויות באמת לכל משך הזמן."],
+  ["באילו שפות?", "עברית, ערבית, אנגלית, גרמנית, צרפתית, ספרדית וטורקית."],
+  ["איך מוחקים חשבון?", "ממסך הפרופיל באפליקציה, בכל זמן. המידע שלכם נמחק יחד איתו."]
+ ],
+ "ctaT": "התור הבא שלכם במרחק לחיצה", "ctaS": "הורידו את Mawid בחינם.",
+ "privacy": "פרטיות", "contact": "יצירת קשר"
+},
+"ar": {
+ "metaT": "Mawid – تطبيق حجز مواعيد للحلاقين وصالونات التجميل والمدربين",
+ "metaD": "Mawid تطبيق مجاني لحجز المواعيد للزبائن ورزنامة ذكية للحلاقين وصالونات الشعر وخبيرات التجميل والأظافر والمدربين الشخصيين والسبا. احجز بكبسة، على مدار الساعة. للآيفون والأندرويد.",
+ "h1a": "حجز مواعيد أونلاين", "h1b": "للحلاقين وصالونات التجميل والمدربين",
+ "sub": "الزبائن بيحجزوا بكبسة، 24/7. انت بتكمّل شغلك والرزنامة بتتعبّى لحالها، بدون تلفونات ورسائل.",
+ "appstore": "نزّل من", "play": "نزّل من",
+ "free": "مجاني للزبائن · 14 يوم تجربة مجانية للمصالح · 7 لغات · متوفر بكل العالم",
+ "cliT": "للزبائن",
+ "cli": [
+  ["🔎", "لاقي المصلحة", "ابحث باسم المصلحة أو صاحبها أو رقم التلفون أو المدينة، أو حسب الفئة: تجميل، رياضة وعافية."],
+  ["🗓️", "اختار وقت فاضي", "بتشوف كل خدمة مع السعر والمدة، بتختار وحدة أو أكثر وبتطلعلك بس الأوقات الفاضية فعلًا."],
+  ["🔔", "بيوصلك تذكير", "تذكير قبل بيوم وقبل بساعتين. إلغاء أو حجز من جديد من \"مواعيدي\" بكبسة."]
+ ],
+ "bizT": "لأصحاب المصالح",
+ "biz": [
+  ["⚡", "جاهز بـ3 دقايق", "خدمات جاهزة لكل فئة، بس اختار وحط السعر، أو زيد خدمة خاصة فيك."],
+  ["📅", "رزنامة ذكية", "المواعيد الجديدة بتظهر فورًا، بدون تداخل، مع الدخل المتوقع لليوم."],
+  ["🔔", "إشعارات فورية", "إشعار لحظة ما زبون يحجز. والزبون بيوصله إشعار إذا انلغى دوره."],
+  ["🕒", "ساعاتك وقوانينك", "أيام وساعات الشغل، استراحات، يوم مقسوم، أيام عطلة ورسالة إجازة."],
+  ["💺", "كم زبون بنفس الوقت", "للصالونات اللي فيها كم كرسي وللصفوف الجماعية."],
+  ["📊", "ملخص شهري", "الدخل، اللي ما إجوا، أكثر الخدمات طلبًا والزبائن الدائمين بنظرة وحدة."],
+  ["🎨", "صفحة مصلحة حلوة", "لوجو، صورة غلاف، موقع دقيق، Waze و Google Maps، 7 ثيمات ووضع ليلي."],
+  ["🖨️", "لافتة QR للطباعة", "حطها عالكاونتر، الزبائن بيمسحوها وبيحجزوا فورًا."],
+  ["🌍", "بيشتغل ببلدك", "مدينتك وعملتك وتوقيتك، بـ7 لغات."]
+ ],
+ "whoT": "مناسب لـ",
+ "who": ["حلاقين", "صالونات شعر", "خبيرات تجميل", "أظافر", "رموش وحواجب", "مدربين شخصيين", "استوديو بيلاتس ويوغا", "مساج", "سبا"],
+ "shotsT": "نظرة على التطبيق",
+ "alts": ["شاشة البداية للزبون في Mawid – البحث عن حلاقين وصالونات", "اختيار الخدمات مع السعر والمدة", "اختيار وقت فاضي للموعد", "رزنامة المصلحة مع مواعيد اليوم والدخل المتوقع", "خدمات جاهزة للحلاق", "ملخص الدخل الشهري", "اختيار ثيم لصفحة المصلحة"],
+ "priceT": "أسعار بسيطة",
+ "price": [["الزبائن", "دايمًا مجاني. احجز، الغي واحجز من جديد بدون ما تدفع إشي."], ["المصالح", "اشتراك شهري أو سنوي. أول 14 يوم مجانًا، وفيك تلغي بأي وقت."]],
+ "faqT": "أسئلة",
+ "faq": [
+  ["هل Mawid مجاني؟", "للزبائن أيوا، دايمًا. المصالح بتاخد 14 يوم مجانًا وبعدها اشتراك شهري أو سنوي."],
+  ["أي مصالح بتقدر تستعمل Mawid؟", "كل مصلحة بتشتغل بمواعيد: حلاقين، صالونات شعر، تجميل، أظافر ورموش، مدربين شخصيين، بيلاتس ويوغا، مساج وسبا."],
+  ["بيشتغل برّا البلاد؟", "أيوا. Mawid بيشتغل بكل العالم، مع مدن وعملة وتوقيت حسب بلدك."],
+  ["بقدر أحجز كم خدمة مع بعض؟", "أيوا. بتختار خدمة وحدة أو أكثر و Mawid بيعرض بس الأوقات الفاضية لكل المدة."],
+  ["أي لغات؟", "العربية، العبرية، الإنجليزية، الألمانية، الفرنسية، الإسبانية والتركية."],
+  ["كيف بمسح حسابي؟", "من شاشة الملف الشخصي بالتطبيق، بأي وقت. معلوماتك بتنمسح معه."]
+ ],
+ "ctaT": "موعدك الجاي على بعد كبسة", "ctaS": "نزّل Mawid مجانًا.",
+ "privacy": "الخصوصية", "contact": "تواصل"
+},
+"de": {
+ "metaT": "Mawid – Termin-App für Friseure, Kosmetik & Personal Trainer",
+ "metaD": "Mawid ist die kostenlose Termin-App für Kunden und der smarte Kalender für Barbershops, Friseure, Kosmetik- und Nagelstudios, Personal Trainer und Spas. Mit einem Tipp buchen, rund um die Uhr. iPhone & Android.",
+ "h1a": "Online-Termine für", "h1b": "Friseure, Kosmetik & Trainer",
+ "sub": "Kunden buchen mit einem Tipp, rund um die Uhr. Du arbeitest weiter, während sich dein Kalender von selbst füllt – ohne Anrufe und Nachrichten.",
+ "appstore": "Laden im", "play": "Jetzt bei",
+ "free": "Kostenlos für Kunden · 14 Tage gratis für Betriebe · 7 Sprachen · Weltweit verfügbar",
+ "cliT": "Für Kunden",
+ "cli": [
+  ["🔎", "Betrieb finden", "Suche nach Name, Inhaber, Telefonnummer oder Stadt – oder stöbere in Beauty, Fitness und Wellness."],
+  ["🗓️", "Freie Zeit wählen", "Jede Leistung mit Preis und Dauer. Wähle eine oder mehrere – es erscheinen nur wirklich freie Zeiten."],
+  ["🔔", "Erinnert werden", "Erinnerung am Vortag und 2 Stunden vorher. Stornieren oder neu buchen mit einem Tipp."]
+ ],
+ "bizT": "Für Betriebe",
+ "biz": [
+  ["⚡", "In 3 Minuten startklar", "Fertige Leistungen für jede Branche – auswählen, Preis festlegen oder eigene hinzufügen."],
+  ["📅", "Smarter Kalender", "Neue Buchungen erscheinen sofort, ohne Überschneidungen, mit erwartetem Tagesumsatz."],
+  ["🔔", "Sofort-Benachrichtigungen", "Du erfährst sofort von jeder neuen Buchung. Kunden werden bei Stornierungen benachrichtigt."],
+  ["🕒", "Deine Zeiten, deine Regeln", "Arbeitstage und -zeiten, Pausen, geteilte Tage, freie Tage und Urlaubsnachricht."],
+  ["💺", "Mehrere Kunden gleichzeitig", "Für Salons mit mehreren Stühlen und für Gruppenkurse."],
+  ["📊", "Monatsübersicht", "Umsatz, Nichterscheinen, Top-Leistungen und Stammkunden auf einen Blick."],
+  ["🎨", "Schöne Betriebsseite", "Logo, Titelbild, genauer Standort, Waze und Google Maps, 7 Designs und Dunkelmodus."],
+  ["🖨️", "QR-Schild zum Ausdrucken", "An die Theke stellen – Kunden scannen und buchen sofort."],
+  ["🌍", "Passt zu deinem Land", "Deine Stadt, Währung und Zeitzone, in 7 Sprachen."]
+ ],
+ "whoT": "Gemacht für",
+ "who": ["Barbershops", "Friseursalons", "Kosmetikstudios", "Nagelstudios", "Wimpern & Brauen", "Personal Trainer", "Pilates- & Yogastudios", "Massage", "Spas"],
+ "shotsT": "Ein Blick in die App",
+ "alts": ["Mawid Startbildschirm – Friseure und Salons in der Nähe finden", "Leistungen mit Preis und Dauer wählen", "Freie Terminzeit auswählen", "Betriebskalender mit heutigen Buchungen und erwartetem Umsatz", "Fertige Leistungen für einen Barbershop", "Monatliche Umsatzübersicht", "Design für die Betriebsseite wählen"],
+ "priceT": "Einfache Preise",
+ "price": [["Kunden", "Immer kostenlos. Buchen, stornieren und neu buchen, ohne etwas zu zahlen."], ["Betriebe", "Monats- oder Jahresabo. Die ersten 14 Tage sind kostenlos, jederzeit kündbar."]],
+ "faqT": "Fragen",
+ "faq": [
+  ["Ist Mawid kostenlos?", "Für Kunden ja – immer. Betriebe testen 14 Tage gratis, danach Monats- oder Jahresabo."],
+  ["Welche Betriebe können Mawid nutzen?", "Jeder Betrieb mit Terminen: Barbershops, Friseure, Kosmetik-, Nagel- und Wimpernstudios, Personal Trainer, Pilates- und Yogastudios, Massage und Spas."],
+  ["Funktioniert Mawid in meinem Land?", "Ja. Mawid funktioniert weltweit, mit Städten, Währung und Zeitzone je nach Land."],
+  ["Können Kunden mehrere Leistungen auf einmal buchen?", "Ja. Mawid zeigt dann nur Zeiten, die für die gesamte Dauer wirklich frei sind."],
+  ["Welche Sprachen gibt es?", "Deutsch, Englisch, Französisch, Spanisch, Türkisch, Hebräisch und Arabisch."],
+  ["Wie lösche ich mein Konto?", "Jederzeit im Profil in der App. Deine Daten werden mitgelöscht."]
+ ],
+ "ctaT": "Dein nächster Termin ist nur einen Tipp entfernt", "ctaS": "Lade Mawid kostenlos herunter.",
+ "privacy": "Datenschutz", "contact": "Kontakt"
+},
+"fr": {
+ "metaT": "Mawid – Application de prise de RDV pour coiffeurs, instituts et coachs",
+ "metaD": "Mawid est l'application gratuite de prise de rendez-vous pour les clients et l'agenda intelligent des barbiers, coiffeurs, esthéticiennes, prothésistes ongulaires, coachs sportifs et spas. Réservez en un geste, 24h/24. iPhone et Android.",
+ "h1a": "Réservation en ligne pour", "h1b": "coiffeurs, instituts & coachs",
+ "sub": "Vos clients réservent en un geste, 24h/24. Vous continuez à travailler pendant que votre agenda se remplit – fini les appels et les messages.",
+ "appstore": "Télécharger dans", "play": "Disponible sur",
+ "free": "Gratuit pour les clients · 14 jours offerts aux pros · 7 langues · Disponible dans le monde entier",
+ "cliT": "Pour les clients",
+ "cli": [
+  ["🔎", "Trouvez votre adresse", "Recherchez par nom, gérant, téléphone ou ville, ou parcourez beauté, sport et bien-être."],
+  ["🗓️", "Choisissez un créneau libre", "Chaque prestation avec prix et durée. Choisissez-en une ou plusieurs : seuls les vrais créneaux libres s'affichent."],
+  ["🔔", "Recevez un rappel", "La veille et 2 heures avant. Annulez ou reprenez rendez-vous en un geste."]
+ ],
+ "bizT": "Pour les pros",
+ "biz": [
+  ["⚡", "Prêt en 3 minutes", "Des prestations prêtes pour chaque métier : choisissez, fixez le prix ou ajoutez les vôtres."],
+  ["📅", "Agenda intelligent", "Les réservations arrivent instantanément, sans chevauchement, avec le chiffre prévu du jour."],
+  ["🔔", "Notifications instantanées", "Vous êtes prévenu dès qu'un client réserve. Le client est prévenu en cas d'annulation."],
+  ["🕒", "Vos horaires, vos règles", "Jours et heures d'ouverture, pauses, journées coupées, congés et message de vacances."],
+  ["💺", "Plusieurs clients à la fois", "Pour les salons à plusieurs fauteuils et les cours collectifs."],
+  ["📊", "Bilan mensuel", "Chiffre d'affaires, absences, prestations populaires et clients fidèles en un coup d'œil."],
+  ["🎨", "Une belle page pro", "Logo, photo de couverture, adresse exacte, Waze et Google Maps, 7 thèmes et mode sombre."],
+  ["🖨️", "Affiche QR à imprimer", "Posez-la au comptoir : les clients scannent et réservent aussitôt."],
+  ["🌍", "Adapté à votre pays", "Votre ville, votre devise et votre fuseau horaire, en 7 langues."]
+ ],
+ "whoT": "Conçu pour",
+ "who": ["Barbiers", "Salons de coiffure", "Esthéticiennes", "Ongleries", "Cils & sourcils", "Coachs sportifs", "Studios de pilates & yoga", "Massage", "Spas"],
+ "shotsT": "Aperçu de l'application",
+ "alts": ["Écran d'accueil Mawid – trouver un coiffeur ou un salon", "Choix des prestations avec prix et durée", "Choix d'un créneau libre", "Agenda pro avec les rendez-vous du jour et le chiffre prévu", "Prestations prêtes pour un barbier", "Bilan mensuel du chiffre d'affaires", "Choix d'un thème pour la page pro"],
+ "priceT": "Des prix simples",
+ "price": [["Clients", "Toujours gratuit. Réservez, annulez et reprenez rendez-vous sans rien payer."], ["Pros", "Abonnement mensuel ou annuel. Les 14 premiers jours sont offerts, résiliable à tout moment."]],
+ "faqT": "Questions",
+ "faq": [
+  ["Mawid est-il gratuit ?", "Pour les clients, oui, toujours. Les pros ont 14 jours offerts, puis un abonnement mensuel ou annuel."],
+  ["Quels métiers peuvent utiliser Mawid ?", "Toute activité sur rendez-vous : barbiers, coiffeurs, esthéticiennes, ongles et cils, coachs sportifs, pilates et yoga, massage et spas."],
+  ["Mawid fonctionne-t-il dans mon pays ?", "Oui. Mawid fonctionne dans le monde entier, avec villes, devise et fuseau horaire selon votre pays."],
+  ["Peut-on réserver plusieurs prestations à la fois ?", "Oui. Mawid n'affiche alors que les créneaux libres pour toute la durée."],
+  ["Quelles langues ?", "Français, anglais, allemand, espagnol, turc, hébreu et arabe."],
+  ["Comment supprimer mon compte ?", "Depuis l'écran Profil de l'application, à tout moment. Vos données sont supprimées avec lui."]
+ ],
+ "ctaT": "Votre prochain rendez-vous en un geste", "ctaS": "Téléchargez Mawid gratuitement.",
+ "privacy": "Confidentialité", "contact": "Contact"
+},
+"es": {
+ "metaT": "Mawid – App de citas para barberías, salones de belleza y entrenadores",
+ "metaD": "Mawid es la app gratuita para reservar citas y la agenda inteligente de barberías, peluquerías, esteticistas, manicuristas, entrenadores personales y spas. Reserva con un toque, 24/7. iPhone y Android.",
+ "h1a": "Reservas online para", "h1b": "barberías, salones y entrenadores",
+ "sub": "Tus clientes reservan con un toque, 24/7. Tú sigues trabajando mientras tu agenda se llena sola, sin llamadas ni mensajes.",
+ "appstore": "Descárgalo en", "play": "Disponible en",
+ "free": "Gratis para clientes · 14 días gratis para negocios · 7 idiomas · Disponible en todo el mundo",
+ "cliT": "Para clientes",
+ "cli": [
+  ["🔎", "Encuentra tu sitio", "Busca por nombre, dueño, teléfono o ciudad, o explora belleza, fitness y bienestar."],
+  ["🗓️", "Elige una hora libre", "Cada servicio con precio y duración. Elige uno o varios y solo verás horas realmente libres."],
+  ["🔔", "Recibe un recordatorio", "Un día antes y 2 horas antes. Cancela o vuelve a reservar con un toque."]
+ ],
+ "bizT": "Para negocios",
+ "biz": [
+  ["⚡", "Listo en 3 minutos", "Servicios listos para cada sector: elige y pon tu precio, o añade los tuyos."],
+  ["📅", "Agenda inteligente", "Las reservas aparecen al instante, sin solapes, con los ingresos previstos del día."],
+  ["🔔", "Notificaciones al instante", "Te avisamos en cuanto un cliente reserva. El cliente recibe aviso si se cancela su cita."],
+  ["🕒", "Tus horarios, tus reglas", "Días y horas de trabajo, descansos, jornada partida, días libres y mensaje de vacaciones."],
+  ["💺", "Varios clientes a la vez", "Para salones con varios sillones y clases en grupo."],
+  ["📊", "Resumen mensual", "Ingresos, ausencias, servicios más pedidos y clientes habituales de un vistazo."],
+  ["🎨", "Una página de negocio bonita", "Logo, foto de portada, ubicación exacta, Waze y Google Maps, 7 temas y modo oscuro."],
+  ["🖨️", "Cartel QR para imprimir", "Ponlo en el mostrador: los clientes lo escanean y reservan al momento."],
+  ["🌍", "Funciona en tu país", "Tu ciudad, tu moneda y tu zona horaria, en 7 idiomas."]
+ ],
+ "whoT": "Hecho para",
+ "who": ["Barberías", "Peluquerías", "Esteticistas", "Manicuristas", "Pestañas y cejas", "Entrenadores personales", "Estudios de pilates y yoga", "Masajes", "Spas"],
+ "shotsT": "Un vistazo a la app",
+ "alts": ["Pantalla de inicio de Mawid – buscar barberías y salones", "Elegir servicios con precio y duración", "Elegir una hora libre para la cita", "Agenda del negocio con las citas de hoy e ingresos previstos", "Servicios listos para una barbería", "Resumen mensual de ingresos", "Elegir un tema para la página del negocio"],
+ "priceT": "Precios sencillos",
+ "price": [["Clientes", "Siempre gratis. Reserva, cancela y vuelve a reservar sin pagar nada."], ["Negocios", "Suscripción mensual o anual. Los primeros 14 días son gratis y puedes cancelar cuando quieras."]],
+ "faqT": "Preguntas",
+ "faq": [
+  ["¿Mawid es gratis?", "Para clientes, sí, siempre. Los negocios tienen 14 días gratis y luego una suscripción mensual o anual."],
+  ["¿Qué negocios pueden usar Mawid?", "Cualquier negocio con citas: barberías, peluquerías, esteticistas, uñas y pestañas, entrenadores personales, pilates y yoga, masajes y spas."],
+  ["¿Funciona en mi país?", "Sí. Mawid funciona en todo el mundo, con ciudades, moneda y zona horaria según tu país."],
+  ["¿Se pueden reservar varios servicios a la vez?", "Sí. Mawid solo muestra horas libres para toda la duración."],
+  ["¿En qué idiomas?", "Español, inglés, alemán, francés, turco, hebreo y árabe."],
+  ["¿Cómo borro mi cuenta?", "Desde la pantalla de Perfil de la app, cuando quieras. Tus datos se borran con ella."]
+ ],
+ "ctaT": "Tu próxima cita, a un toque", "ctaS": "Descarga Mawid gratis.",
+ "privacy": "Privacidad", "contact": "Contacto"
+},
+"tr": {
+ "metaT": "Mawid – Berber, Kuaför ve Antrenörler için Randevu Uygulaması",
+ "metaD": "Mawid, müşteriler için ücretsiz randevu uygulaması; berberler, kuaförler, güzellik ve tırnak salonları, kişisel antrenörler ve spalar için akıllı takvim. Tek dokunuşla, 7/24 randevu. iPhone ve Android.",
+ "h1a": "Online randevu:", "h1b": "berber, kuaför ve antrenörler",
+ "sub": "Müşteriler tek dokunuşla, 7/24 randevu alır. Sen çalışmaya devam edersin, takvimin kendiliğinden dolar – telefon ve mesaj yok.",
+ "appstore": "İndir:", "play": "Hemen al:",
+ "free": "Müşteriler için ücretsiz · İşletmelere 14 gün ücretsiz · 7 dil · Tüm dünyada",
+ "cliT": "Müşteriler için",
+ "cli": [
+  ["🔎", "İşletmeni bul", "İşletme adı, sahibi, telefon veya şehre göre ara ya da güzellik, spor ve sağlıklı yaşam kategorilerine göz at."],
+  ["🗓️", "Boş saati seç", "Her hizmet fiyatı ve süresiyle. Bir veya birkaç hizmet seç, sadece gerçekten boş saatler görünür."],
+  ["🔔", "Hatırlatma al", "Bir gün önce ve 2 saat önce. Tek dokunuşla iptal et veya yeniden randevu al."]
+ ],
+ "bizT": "İşletmeler için",
+ "biz": [
+  ["⚡", "3 dakikada hazır", "Her sektör için hazır hizmetler: seç, fiyatı belirle veya kendi hizmetini ekle."],
+  ["📅", "Akıllı takvim", "Yeni randevular anında görünür, çakışma olmaz, günlük beklenen gelirle."],
+  ["🔔", "Anında bildirim", "Müşteri randevu aldığı anda haber alırsın. Randevu iptal edilirse müşteri bilgilendirilir."],
+  ["🕒", "Senin saatlerin, senin kuralların", "Çalışma günleri ve saatleri, molalar, bölünmüş günler, izin günleri ve tatil mesajı."],
+  ["💺", "Aynı anda birden fazla müşteri", "Birden fazla koltuğu olan salonlar ve grup dersleri için."],
+  ["📊", "Aylık özet", "Gelir, gelmeyenler, popüler hizmetler ve sadık müşteriler tek bakışta."],
+  ["🎨", "Şık işletme sayfası", "Logo, kapak fotoğrafı, tam konum, Waze ve Google Maps, 7 tema ve karanlık mod."],
+  ["🖨️", "Yazdırılabilir QR tabela", "Tezgaha koy, müşteriler tarayıp hemen randevu alsın."],
+  ["🌍", "Ülkene uygun", "Kendi şehrin, para birimin ve saat dilimin, 7 dilde."]
+ ],
+ "whoT": "Kimler için",
+ "who": ["Berberler", "Kuaförler", "Güzellik salonları", "Tırnak salonları", "Kirpik ve kaş", "Kişisel antrenörler", "Pilates ve yoga stüdyoları", "Masaj", "Spa"],
+ "shotsT": "Uygulamaya bir bakış",
+ "alts": ["Mawid ana ekranı – berber ve kuaför ara", "Fiyat ve süreyle hizmet seçimi", "Boş randevu saati seçimi", "Bugünkü randevular ve beklenen gelirle işletme takvimi", "Berber için hazır hizmetler", "Aylık gelir özeti", "İşletme sayfası için tema seçimi"],
+ "priceT": "Basit fiyatlandırma",
+ "price": [["Müşteriler", "Her zaman ücretsiz. Hiçbir şey ödemeden randevu al, iptal et, yeniden al."], ["İşletmeler", "Aylık veya yıllık abonelik. İlk 14 gün ücretsiz, istediğin zaman iptal edebilirsin."]],
+ "faqT": "Sorular",
+ "faq": [
+  ["Mawid ücretsiz mi?", "Müşteriler için evet, her zaman. İşletmeler 14 gün ücretsiz dener, sonra aylık veya yıllık abonelik."],
+  ["Hangi işletmeler Mawid kullanabilir?", "Randevuyla çalışan her işletme: berberler, kuaförler, güzellik, tırnak ve kirpik salonları, kişisel antrenörler, pilates ve yoga, masaj ve spa."],
+  ["Ülkemde çalışır mı?", "Evet. Mawid tüm dünyada çalışır; şehir, para birimi ve saat dilimi ülkene göre ayarlanır."],
+  ["Birden fazla hizmet birlikte alınabilir mi?", "Evet. Mawid sadece tüm süre boyunca gerçekten boş olan saatleri gösterir."],
+  ["Hangi diller var?", "Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, İbranice ve Arapça."],
+  ["Hesabımı nasıl silerim?", "Uygulamadaki Profil ekranından, istediğin zaman. Verilerin de silinir."]
+ ],
+ "ctaT": "Bir sonraki randevun bir dokunuş uzağında", "ctaS": "Mawid'i ücretsiz indir.",
+ "privacy": "Gizlilik", "contact": "İletişim"
+}
+}

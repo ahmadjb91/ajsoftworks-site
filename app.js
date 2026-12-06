@@ -22,6 +22,15 @@ const APPS = [
     appStore: "https://apps.apple.com/app/mainu-whos-most-likely-to/id6835141764",
     // Google Play: not live yet. When it is, paste the store link here.
     googlePlay: ""
+  },
+  {
+    key: "mawid",
+    page: "/mawid/",
+    name: "Mawid",
+    color: "linear-gradient(135deg,#e8836b,#7a3560)",
+    icon: "calendar",
+    appStore: "https://apps.apple.com/app/id6821429236",
+    googlePlay: "https://play.google.com/store/apps/details?id=app.mawid"
   }
 ];
 /* ===================================================================== */
