@@ -1,6 +1,7 @@
 /* All site texts, per language. Edit the wording here. */
 const I18N = {
 en: {
+  nav_ai: "AI Agents", ai_h: "AI agents for your business", ai_p: "Ready-to-use n8n AI agent templates. Download instantly, import in one click and follow the step-by-step guide.", ai_btn: "See all AI agents on Gumroad →", ai_note: "Instant download · Secure checkout by Gumroad", ai_buy: "Get it →", ai_best: "Best value", ai_d1: "A 24/7 website chat that answers customers from your own knowledge base.", ai_d2: "Books appointments into your Google Calendar, with no double-booking.", ai_d3: "Scores every lead, saves it to Google Sheets and replies by email in seconds.", ai_d4: "All 3 agents in one package – save $28.",
   nav_shop: "Shop", shop_h: "Our design shop", shop_p: "Original designs by AJ Softworks on T-shirts, stickers, mugs, hoodies and more.", shop_btn: "Visit our shop on Redbubble →", shop_note: "Printed and shipped worldwide by Redbubble.",
   learn_more: "Learn more →",
   follow: "Follow us",
@@ -33,6 +34,7 @@ en: {
   mainu_f: ["A new question every day", "Play with groups of 3 or more", "Fun challenges: “How well do you know me?” and Friend Match", "Available in 7 languages"]
 },
 he: {
+  nav_ai: "סוכני AI", ai_h: "סוכני AI לעסק שלך", ai_p: "תבניות מוכנות של סוכני AI ל-n8n. הורדה מיידית, ייבוא בלחיצה ומדריך התקנה צעד אחר צעד.", ai_btn: "לכל סוכני ה-AI ב-Gumroad ←", ai_note: "הורדה מיידית · תשלום מאובטח דרך Gumroad", ai_buy: "לרכישה ←", ai_best: "הכי משתלם", ai_d1: "צ׳אט 24/7 באתר שעונה ללקוחות לפי מאגר הידע שלך.", ai_d2: "קובע תורים ביומן Google שלך, בלי כפילויות.", ai_d3: "מדרג כל ליד, שומר ב-Google Sheets ועונה במייל תוך שניות.", ai_d4: "כל 3 הסוכנים בחבילה אחת – חיסכון של 28$.",
   nav_shop: "חנות", shop_h: "חנות העיצובים שלנו", shop_p: "עיצובים מקוריים של AJ Softworks על חולצות, מדבקות, ספלים, קפוצ׳ונים ועוד.", shop_btn: "לחנות שלנו ב-Redbubble ←", shop_note: "ההדפסה והמשלוח לכל העולם מתבצעים על ידי Redbubble.",
   learn_more: "למידע נוסף ←",
   follow: "עקבו אחרינו",
@@ -65,6 +67,7 @@ he: {
   mainu_f: ["שאלה חדשה כל יום", "משחקים בקבוצה של 3 ומעלה", "אתגרים מהנים: \"כמה אתה מכיר אותי?\" ו־Friend Match", "זמין ב־7 שפות"]
 },
 ar: {
+  nav_ai: "وكلاء الذكاء الاصطناعي", ai_h: "وكلاء ذكاء اصطناعي لعملك", ai_p: "قوالب جاهزة لوكلاء الذكاء الاصطناعي على n8n. تنزيل فوري واستيراد بنقرة واحدة ودليل إعداد خطوة بخطوة.", ai_btn: "جميع الوكلاء على Gumroad ←", ai_note: "تنزيل فوري · دفع آمن عبر Gumroad", ai_buy: "احصل عليه ←", ai_best: "الأوفر", ai_d1: "دردشة على موقعك على مدار الساعة تجيب العملاء من قاعدة معارفك.", ai_d2: "يحجز المواعيد في تقويم Google دون أي تكرار.", ai_d3: "يقيّم كل عميل محتمل ويحفظه في Google Sheets ويرد بالبريد خلال ثوانٍ.", ai_d4: "الوكلاء الثلاثة في حزمة واحدة – وفّر 28$.",
   nav_shop: "المتجر", shop_h: "متجر التصاميم", shop_p: "تصاميم أصلية من AJ Softworks على القمصان والملصقات والأكواب والهوديز والمزيد.", shop_btn: "زوروا متجرنا على Redbubble ←", shop_note: "الطباعة والشحن لجميع أنحاء العالم عبر Redbubble.",
   learn_more: "اعرف المزيد ←",
   follow: "تابعونا",
@@ -97,6 +100,7 @@ ar: {
   mainu_f: ["سؤال جديد كل يوم", "العب مع مجموعة من 3 أشخاص أو أكثر", "تحديات ممتعة: \"كم تعرفني؟\" و Friend Match", "متوفر بـ 7 لغات"]
 },
 es: {
+  nav_ai: "Agentes IA", ai_h: "Agentes de IA para tu negocio", ai_p: "Plantillas de agentes de IA para n8n listas para usar. Descarga inmediata, importación en un clic y guía paso a paso.", ai_btn: "Ver todos los agentes en Gumroad →", ai_note: "Descarga inmediata · Pago seguro con Gumroad", ai_buy: "Obtener →", ai_best: "Mejor precio", ai_d1: "Chat 24/7 en tu web que responde con tu propia base de conocimiento.", ai_d2: "Reserva citas en tu Google Calendar sin duplicados.", ai_d3: "Puntúa cada lead, lo guarda en Google Sheets y responde por email en segundos.", ai_d4: "Los 3 agentes en un paquete: ahorra 28 $.",
   nav_shop: "Tienda", shop_h: "Nuestra tienda de diseños", shop_p: "Diseños originales de AJ Softworks en camisetas, pegatinas, tazas, sudaderas y más.", shop_btn: "Visita nuestra tienda en Redbubble →", shop_note: "Impreso y enviado a todo el mundo por Redbubble.",
   learn_more: "Más información →",
   follow: "Síguenos",
@@ -129,6 +133,7 @@ es: {
   mainu_f: ["Una pregunta nueva cada día", "Juega en grupos de 3 o más", "Retos divertidos: “¿Cuánto me conoces?” y Friend Match", "Disponible en 7 idiomas"]
 },
 fr: {
+  nav_ai: "Agents IA", ai_h: "Des agents IA pour votre entreprise", ai_p: "Modèles d’agents IA n8n prêts à l’emploi. Téléchargement immédiat, import en un clic et guide pas à pas.", ai_btn: "Voir tous les agents sur Gumroad →", ai_note: "Téléchargement immédiat · Paiement sécurisé par Gumroad", ai_buy: "Obtenir →", ai_best: "Meilleure offre", ai_d1: "Un chat 24h/24 sur votre site qui répond grâce à votre base de connaissances.", ai_d2: "Prend les rendez-vous dans votre Google Agenda, sans doublon.", ai_d3: "Note chaque prospect, l’enregistre dans Google Sheets et répond par e-mail en quelques secondes.", ai_d4: "Les 3 agents en un pack – économisez 28 $.",
   nav_shop: "Boutique", shop_h: "Notre boutique de designs", shop_p: "Des designs originaux d’AJ Softworks sur t-shirts, stickers, mugs, sweats et plus.", shop_btn: "Visitez notre boutique sur Redbubble →", shop_note: "Imprimé et expédié dans le monde entier par Redbubble.",
   learn_more: "En savoir plus →",
   follow: "Suivez-nous",
@@ -161,6 +166,7 @@ fr: {
   mainu_f: ["Une nouvelle question chaque jour", "Jouez à partir de 3 personnes", "Défis amusants : « Me connais-tu vraiment ? » et Friend Match", "Disponible en 7 langues"]
 },
 de: {
+  nav_ai: "KI-Agenten", ai_h: "KI-Agenten für Ihr Unternehmen", ai_p: "Sofort einsetzbare n8n-KI-Agenten-Vorlagen. Sofort-Download, Import mit einem Klick und Schritt-für-Schritt-Anleitung.", ai_btn: "Alle KI-Agenten auf Gumroad →", ai_note: "Sofort-Download · Sichere Zahlung über Gumroad", ai_buy: "Holen →", ai_best: "Bestes Angebot", ai_d1: "Ein 24/7-Website-Chat, der aus Ihrer eigenen Wissensdatenbank antwortet.", ai_d2: "Bucht Termine in Ihren Google Kalender – ohne Doppelbuchungen.", ai_d3: "Bewertet jeden Lead, speichert ihn in Google Sheets und antwortet in Sekunden per E-Mail.", ai_d4: "Alle 3 Agenten im Paket – 28 $ sparen.",
   nav_shop: "Shop", shop_h: "Unser Design-Shop", shop_p: "Originelle Designs von AJ Softworks auf T-Shirts, Stickern, Tassen, Hoodies und mehr.", shop_btn: "Zu unserem Shop auf Redbubble →", shop_note: "Gedruckt und weltweit versendet von Redbubble.",
   learn_more: "Mehr erfahren →",
   follow: "Folge uns",
@@ -193,6 +199,7 @@ de: {
   mainu_f: ["Jeden Tag eine neue Frage", "Spielbar ab 3 Personen", "Lustige Challenges: „Wie gut kennst du mich?“ und Friend Match", "In 7 Sprachen verfügbar"]
 },
 ru: {
+  nav_ai: "ИИ-агенты", ai_h: "ИИ-агенты для вашего бизнеса", ai_p: "Готовые шаблоны ИИ-агентов для n8n. Мгновенная загрузка, импорт в один клик и пошаговая инструкция.", ai_btn: "Все ИИ-агенты на Gumroad →", ai_note: "Мгновенная загрузка · Безопасная оплата через Gumroad", ai_buy: "Купить →", ai_best: "Выгоднее всего", ai_d1: "Чат на сайте 24/7, который отвечает клиентам по вашей базе знаний.", ai_d2: "Записывает клиентов в ваш Google Календарь без накладок.", ai_d3: "Оценивает каждого лида, сохраняет в Google Sheets и отвечает по email за секунды.", ai_d4: "Все 3 агента в одном пакете — экономия 28 $.",
   nav_shop: "Магазин", shop_h: "Наш магазин дизайнов", shop_p: "Оригинальные дизайны AJ Softworks на футболках, стикерах, кружках, худи и не только.", shop_btn: "Перейти в наш магазин на Redbubble →", shop_note: "Печать и доставка по всему миру — Redbubble.",
   learn_more: "Подробнее →",
   follow: "Подписывайтесь на нас",
@@ -225,6 +232,7 @@ ru: {
   mainu_f: ["Каждый день новый вопрос", "Играйте компанией от 3 человек", "Весёлые испытания: «Насколько хорошо ты меня знаешь?» и Friend Match", "Доступно на 7 языках"]
 },
 tr: {
+  nav_ai: "Yapay Zekâ Ajanları", ai_h: "İşletmeniz için yapay zekâ ajanları", ai_p: "Kullanıma hazır n8n yapay zekâ ajanı şablonları. Anında indirme, tek tıkla içe aktarma ve adım adım kılavuz.", ai_btn: "Tüm ajanlar Gumroad’da →", ai_note: "Anında indirme · Gumroad ile güvenli ödeme", ai_buy: "Satın al →", ai_best: "En avantajlı", ai_d1: "Kendi bilgi bankanızdan müşterilere yanıt veren 7/24 web sitesi sohbeti.", ai_d2: "Google Takvim’inize çakışma olmadan randevu alır.", ai_d3: "Her potansiyel müşteriyi puanlar, Google Sheets’e kaydeder ve saniyeler içinde e-postayla yanıtlar.", ai_d4: "3 ajan tek pakette – 28 $ tasarruf.",
   nav_shop: "Mağaza", shop_h: "Tasarım mağazamız", shop_p: "AJ Softworks’ün özgün tasarımları tişört, çıkartma, kupa, kapüşonlu ve daha fazlasında.", shop_btn: "Redbubble mağazamızı ziyaret edin →", shop_note: "Redbubble tarafından basılır ve dünya çapında gönderilir.",
   learn_more: "Daha fazla bilgi →",
   follow: "Bizi takip edin",
@@ -257,6 +265,7 @@ tr: {
   mainu_f: ["Her gün yeni bir soru", "3 veya daha fazla kişilik gruplarla oynayın", "Eğlenceli meydan okumalar: “Beni ne kadar tanıyorsun?” ve Friend Match", "7 dilde"]
 },
 pt: {
+  nav_ai: "Agentes de IA", ai_h: "Agentes de IA para o seu negócio", ai_p: "Modelos de agentes de IA para n8n prontos para usar. Download imediato, importação com um clique e guia passo a passo.", ai_btn: "Ver todos os agentes no Gumroad →", ai_note: "Download imediato · Pagamento seguro pelo Gumroad", ai_buy: "Obter →", ai_best: "Melhor oferta", ai_d1: "Chat 24/7 no seu site que responde com a sua própria base de conhecimento.", ai_d2: "Agenda horários no seu Google Agenda, sem duplicidade.", ai_d3: "Pontua cada lead, salva no Google Sheets e responde por e-mail em segundos.", ai_d4: "Os 3 agentes em um pacote – economize US$ 28.",
   nav_shop: "Loja", shop_h: "Nossa loja de designs", shop_p: "Designs originais da AJ Softworks em camisetas, adesivos, canecas, moletons e mais.", shop_btn: "Visite nossa loja no Redbubble →", shop_note: "Impresso e enviado para todo o mundo pela Redbubble.",
   learn_more: "Saiba mais →",
   follow: "Siga-nos",
@@ -289,6 +298,7 @@ pt: {
   mainu_f: ["Uma pergunta nova todo dia", "Jogue em grupos de 3 ou mais", "Desafios divertidos: “Quanto você me conhece?” e Friend Match", "Disponível em 7 idiomas"]
 },
 zh: {
+  nav_ai: "AI 智能体", ai_h: "为你的业务打造的 AI 智能体", ai_p: "开箱即用的 n8n AI 智能体模板。即时下载、一键导入，并附分步设置指南。", ai_btn: "在 Gumroad 查看全部 AI 智能体 →", ai_note: "即时下载 · 由 Gumroad 提供安全支付", ai_buy: "立即获取 →", ai_best: "最超值", ai_d1: "全天候网站聊天，根据你自己的知识库回答客户问题。", ai_d2: "自动在你的 Google 日历中预约，绝不重复预订。", ai_d3: "为每个潜在客户打分，保存到 Google 表格，并在几秒内邮件回复。", ai_d4: "3 个智能体一次打包——立省 28 美元。",
   nav_shop: "商店", shop_h: "我们的设计商店", shop_p: "AJ Softworks 原创设计，印在 T 恤、贴纸、马克杯、连帽衫等商品上。", shop_btn: "前往我们的 Redbubble 商店 →", shop_note: "由 Redbubble 印制并配送至全球。",
   learn_more: "了解更多 →",
   follow: "关注我们",

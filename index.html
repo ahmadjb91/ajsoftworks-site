@@ -105,6 +105,19 @@
   .value p{color:var(--muted);font-size:.93rem}
 
 
+  /* ai agents */
+  .ai-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px;max-width:1040px;margin:0 auto 34px}
+  .agent{display:flex;flex-direction:column;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--card);transition:transform .2s,border-color .2s}
+  .agent:hover{transform:translateY(-4px);border-color:var(--accent)}
+  .agent.best{border-color:var(--soon)}
+  .agent img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+  .agent-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+  .agent h3{font-size:1.02rem;font-weight:700;line-height:1.3}
+  .agent p{color:var(--muted);font-size:.9rem;flex:1}
+  .agent .price{display:flex;align-items:center;justify-content:space-between;font-weight:700}
+  .agent .buy{color:var(--accent);font-size:.9rem}
+  .badge{align-self:flex-start;background:var(--soon);color:#0b1120;font-size:.72rem;font-weight:800;padding:3px 10px;border-radius:999px}
+
   /* shop */
   .shop-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;max-width:980px;margin:0 auto 34px}
   .design{display:block;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--card);transition:transform .2s,border-color .2s}
@@ -159,6 +172,7 @@
       <div class="nav-right">
         <div class="nav-links">
           <a href="#apps" data-i18n="nav_apps">Apps</a>
+          <a href="#ai-agents" data-i18n="nav_ai">AI Agents</a>
           <a href="#shop" data-i18n="nav_shop">Shop</a>
           <a href="#about" data-i18n="nav_about">About</a>
           <a href="#contact" data-i18n="nav_contact">Contact</a>
@@ -193,6 +207,53 @@
         <p data-i18n="apps_p">Built with care, available on the App Store and Google Play.</p>
       </div>
       <div class="apps" id="app-list"></div>
+    </div>
+  </section>
+
+  <section id="ai-agents">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 data-i18n="ai_h">AI agents for your business</h2>
+        <p data-i18n="ai_p">Ready-to-use n8n AI agent templates. Download instantly, import in one click and follow the step-by-step guide.</p>
+      </div>
+      <div class="ai-grid">
+        <a class="agent best" href="https://ajsoft.gumroad.com/l/hutphx" target="_blank" rel="noopener">
+          <img src="ai-agents/hutphx.webp" alt="AI Agents Bundle – n8n template by AJ Softworks" loading="lazy" width="640" height="360">
+          <div class="agent-body"><span class="badge" data-i18n="ai_best">Best value</span>
+            <h3 dir="ltr">AI Agents Bundle</h3>
+            <p data-i18n="ai_d4"></p>
+            <div class="price"><span dir="ltr">$69</span><span class="buy" data-i18n="ai_buy">Get it →</span></div>
+          </div>
+        </a>
+        <a class="agent" href="https://ajsoft.gumroad.com/l/owjfsk" target="_blank" rel="noopener">
+          <img src="ai-agents/owjfsk.webp" alt="AI Customer Support Agent – n8n template by AJ Softworks" loading="lazy" width="640" height="360">
+          <div class="agent-body">
+            <h3 dir="ltr">AI Customer Support Agent</h3>
+            <p data-i18n="ai_d1"></p>
+            <div class="price"><span dir="ltr">$29</span><span class="buy" data-i18n="ai_buy">Get it →</span></div>
+          </div>
+        </a>
+        <a class="agent" href="https://ajsoft.gumroad.com/l/yeroco" target="_blank" rel="noopener">
+          <img src="ai-agents/yeroco.webp" alt="AI Appointment Booking Agent – n8n template by AJ Softworks" loading="lazy" width="640" height="360">
+          <div class="agent-body">
+            <h3 dir="ltr">AI Appointment Booking Agent</h3>
+            <p data-i18n="ai_d2"></p>
+            <div class="price"><span dir="ltr">$39</span><span class="buy" data-i18n="ai_buy">Get it →</span></div>
+          </div>
+        </a>
+        <a class="agent" href="https://ajsoft.gumroad.com/l/mucgav" target="_blank" rel="noopener">
+          <img src="ai-agents/mucgav.webp" alt="AI Lead Qualifier & Instant Reply – n8n template by AJ Softworks" loading="lazy" width="640" height="360">
+          <div class="agent-body">
+            <h3 dir="ltr">AI Lead Qualifier & Instant Reply</h3>
+            <p data-i18n="ai_d3"></p>
+            <div class="price"><span dir="ltr">$29</span><span class="buy" data-i18n="ai_buy">Get it →</span></div>
+          </div>
+        </a>
+      </div>
+      <div class="shop-cta">
+        <a class="btn btn-primary" href="https://ajsoft.gumroad.com" target="_blank" rel="noopener" data-i18n="ai_btn">See all AI agents on Gumroad →</a>
+        <p class="shop-note" data-i18n="ai_note">Instant download · Secure checkout by Gumroad</p>
+      </div>
     </div>
   </section>
 
@@ -276,7 +337,7 @@
   </div>
 </footer>
 
-<script src="i18n.js?v=12"></script>
-<script src="app.js?v=12"></script>
+<script src="i18n.js?v=13"></script>
+<script src="app.js?v=13"></script>
 </body>
 </html>
