@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IsItYou? — Protect your parents from scams | AJ Softworks</title>
+<meta name="description" content="IsItYou? connects older parents with their family: one tap to check 'is it really you?', a scam-message checker, a daily I'm OK and an SOS button. By AJ Softworks.">
+<link rel="canonical" href="https://ajsoftworks.com/isityou">
+<meta property="og:title" content="IsItYou? — Protect your parents from scams">
+<meta property="og:description" content="One tap to ask the family 'is it really you?' before sending money. Scam checker, daily I'm OK and SOS.">
+<meta property="og:image" content="https://ajsoftworks.com/isityou/icon-512.png">
+<meta property="og:url" content="https://ajsoftworks.com/isityou">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Heebo:wght@400;700;800&family=Noto+Sans+Arabic:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#0b1120;--card:#141f36;--line:#22304d;--text:#e6ecf5;--muted:#94a3b8;--accent:#3ec8c4;--warm:#ffb547}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:Inter,Heebo,'Noto Sans Arabic',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+  [lang=he] body,[lang=he]{font-family:Heebo,system-ui,sans-serif}
+  [lang=ar] body,[lang=ar]{font-family:'Noto Sans Arabic',system-ui,sans-serif}
+  .wrap{max-width:860px;margin:0 auto;padding:28px 22px 70px}
+  a{color:var(--accent)}
+  header{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:34px;flex-wrap:wrap}
+  header a.home{color:var(--muted);text-decoration:none;font-weight:600}
+  .langs{display:flex;gap:6px}
+  .langs button{background:none;border:1px solid var(--line);border-radius:10px;padding:5px 11px;color:var(--text);font:inherit;font-size:.88rem;cursor:pointer}
+  .langs button.on{border-color:var(--accent);color:var(--accent)}
+  .hero{text-align:center;margin-bottom:34px}
+  .hero img{width:112px;height:112px;border-radius:26px;box-shadow:0 10px 40px #0008;margin-bottom:18px}
+  h1{font-size:2.4rem;font-weight:800;line-height:1.2;margin-bottom:10px}
+  h1 span{color:var(--warm)}
+  .sub{color:#cfd8e6;font-size:1.15rem;max-width:620px;margin:0 auto 22px}
+  .stores{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+  .badge{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:10px 18px;font-weight:600}
+  .badge small{display:block;color:var(--muted);font-weight:400;font-size:.8rem}
+  .invite{background:linear-gradient(135deg,#123a45,#141f36);border:1px solid var(--accent);border-radius:18px;padding:22px 24px;margin-bottom:28px}
+  .invite h2{font-size:1.25rem;margin-bottom:6px}
+  .invite p{color:#cfd8e6}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-bottom:30px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+  .card .ic{font-size:1.7rem;margin-bottom:6px}
+  .card h3{font-size:1.08rem;margin-bottom:4px}
+  .card p{color:#cfd8e6;font-size:.96rem}
+  footer{color:var(--muted);font-size:.9rem;text-align:center;border-top:1px solid var(--line);padding-top:22px}
+  footer a{margin:0 8px}
+  [dir=rtl]{text-align:right}
+  [dir=rtl] .hero,[dir=rtl] footer{text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="home" href="/">← AJ Softworks</a>
+  <div class="langs"><button data-l="en">English</button><button data-l="he">עברית</button><button data-l="ar">العربية</button></div>
+</header>
+
+<div class="hero">
+  <img src="icon-512.png" alt="IsItYou? app icon" width="112" height="112">
+  <h1 data-t="h1">Is it <span>really</span> you?</h1>
+  <p class="sub" data-t="sub">Scammers pretend to be family. IsItYou? lets your parents check with one tap before they send money or share a code, and keeps the whole family close.</p>
+  <div class="stores">
+    <div class="badge">Google Play<small data-t="soon">Coming soon</small></div>
+    <div class="badge">App Store<small data-t="soon">Coming soon</small></div>
+  </div>
+</div>
+
+<div class="invite" id="invite">
+  <h2 data-t="inv_h">Did your family send you an invite?</h2>
+  <p data-t="inv_p">Install IsItYou? on your phone, choose "My family invited me" and type the code from the message. That's it — you're connected.</p>
+</div>
+
+<div class="grid">
+  <div class="card"><div class="ic">📞</div><h3 data-t="f1h">"Is it really you?"</h3><p data-t="f1p">A strange call or message asking for money? One tap asks the family, and the real person answers in seconds.</p></div>
+  <div class="card"><div class="ic">🔍</div><h3 data-t="f2h">Scam checker</h3><p data-t="f2p">Paste a message, a link, a phone number or a screenshot and get a clear answer: safe, suspicious or scam.</p></div>
+  <div class="card"><div class="ic">🔑</div><h3 data-t="f3h">Family code word</h3><p data-t="f3p">A secret word only your family knows, plus short practice drills, so a fake voice can't fool anyone.</p></div>
+  <div class="card"><div class="ic">💚</div><h3 data-t="f4h">Daily "I'm OK"</h3><p data-t="f4p">One tap a day lets everyone know all is well. If it's missed, the family gets a gentle alert.</p></div>
+  <div class="card"><div class="ic">🆘</div><h3 data-t="f5h">SOS and help</h3><p data-t="f5p">Hold the SOS button to alert the family with your location, or ask for help with the phone.</p></div>
+  <div class="card"><div class="ic">🌍</div><h3 data-t="f6h">8 languages</h3><p data-t="f6p">English, العربية, עברית, Русский, Español, Français, Deutsch and Türkçe. Large text, simple screens.</p></div>
+</div>
+
+<footer>
+  <p><a href="privacy/" data-t="priv">Privacy Policy</a> · <a href="terms/" data-t="terms">Terms of Use</a> · <a href="mailto:ajsoftworks@ajsoftworks.com">ajsoftworks@ajsoftworks.com</a></p>
+  <p style="margin-top:8px">© 2026 AJ Softworks</p>
+</footer>
+</div>
+<script>
+const T={
+he:{h1:'זה <span>באמת</span> אתה?',sub:'נוכלים מתחזים לבני משפחה. עם IsItYou? ההורים בודקים בלחיצה אחת לפני שהם שולחים כסף או מוסרים קוד, וכל המשפחה נשארת קרובה.',soon:'בקרוב',inv_h:'המשפחה שלך שלחה לך הזמנה?',inv_p:'מתקינים את IsItYou? בטלפון, בוחרים "המשפחה שלי הזמינה אותי" ומקלידים את הקוד מההודעה. זהו, אתם מחוברים.',f1h:'"זה באמת אתה?"',f1p:'שיחה או הודעה מוזרה שמבקשת כסף? לחיצה אחת שואלת את המשפחה, והאדם האמיתי עונה תוך שניות.',f2h:'בודק הונאות',f2p:'מדביקים הודעה, קישור, מספר טלפון או צילום מסך, ומקבלים תשובה ברורה: בטוח, חשוד או הונאה.',f3h:'מילת קוד משפחתית',f3p:'מילה סודית שרק המשפחה מכירה, ותרגולים קצרים, כדי שקול מזויף לא יוכל לרמות אף אחד.',f4h:'"אני בסדר" יומי',f4p:'לחיצה אחת ביום מעדכנת את כולם שהכול טוב. אם היא לא מגיעה, המשפחה מקבלת התראה עדינה.',f5h:'SOS ועזרה',f5p:'לחיצה ארוכה על SOS מתריעה למשפחה עם המיקום, ואפשר גם לבקש עזרה עם הטלפון.',f6h:'8 שפות',f6p:'English, العربية, עברית, Русский, Español, Français, Deutsch ו-Türkçe. טקסט גדול ומסכים פשוטים.',priv:'מדיניות פרטיות',terms:'תנאי שימוש'},
+ar:{h1:'هل هذا <span>أنت حقًا</span>؟',sub:'المحتالون ينتحلون صفة أفراد العائلة. مع IsItYou? يتحقق الوالدان بلمسة واحدة قبل إرسال المال أو مشاركة أي رمز، وتبقى العائلة كلها قريبة.',soon:'قريبًا',inv_h:'هل أرسلت لك عائلتك دعوة؟',inv_p:'ثبّت IsItYou? على هاتفك، واختر "عائلتي دعتني" واكتب الرمز من الرسالة. هذا كل شيء، أنتم متصلون.',f1h:'"هل هذا أنت حقًا؟"',f1p:'مكالمة أو رسالة غريبة تطلب المال؟ لمسة واحدة تسأل العائلة، والشخص الحقيقي يجيب خلال ثوانٍ.',f2h:'فاحص الاحتيال',f2p:'الصق رسالة أو رابطًا أو رقم هاتف أو لقطة شاشة واحصل على إجابة واضحة: آمن أو مشبوه أو احتيال.',f3h:'كلمة سر عائلية',f3p:'كلمة سرية لا يعرفها إلا أفراد العائلة، مع تمارين قصيرة، حتى لا يخدع صوت مزيف أحدًا.',f4h:'"أنا بخير" يوميًا',f4p:'لمسة واحدة في اليوم تطمئن الجميع. وإذا لم تصل، تتلقى العائلة تنبيهًا لطيفًا.',f5h:'SOS ومساعدة',f5p:'اضغط مطولًا على زر SOS لتنبيه العائلة مع موقعك، أو اطلب المساعدة في استخدام الهاتف.',f6h:'8 لغات',f6p:'English، العربية، עברית، Русский، Español، Français، Deutsch و Türkçe. خط كبير وشاشات بسيطة.',priv:'سياسة الخصوصية',terms:'شروط الاستخدام'}
+};
+const EN={};document.querySelectorAll('[data-t]').forEach(e=>EN[e.dataset.t]=e.innerHTML);
+function setLang(l){
+  const d=l==='en'?EN:Object.assign({},EN,T[l]);
+  document.querySelectorAll('[data-t]').forEach(e=>e.innerHTML=d[e.dataset.t]);
+  document.documentElement.lang=l;document.documentElement.dir=(l==='he'||l==='ar')?'rtl':'ltr';
+  document.querySelectorAll('.langs button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));
+  try{localStorage.setItem('iiy_lang',l)}catch(e){}
+}
+document.querySelectorAll('.langs button').forEach(b=>b.onclick=()=>setLang(b.dataset.l));
+let l='en';try{l=localStorage.getItem('iiy_lang')||''}catch(e){}
+if(!l){const n=(navigator.language||'en').slice(0,2);l=(n==='he'||n==='iw')?'he':n==='ar'?'ar':'en'}
+setLang(l);
+</script>
+</body>
+</html>
