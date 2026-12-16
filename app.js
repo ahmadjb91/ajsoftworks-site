@@ -20,8 +20,7 @@ const APPS = [
     color: "linear-gradient(135deg,#f59e0b,#ec4899)",
     icon: "users",
     appStore: "https://apps.apple.com/app/mainu-whos-most-likely-to/id6835141764",
-    // Google Play: not live yet. When it is, paste the store link here.
-    googlePlay: ""
+    googlePlay: "https://play.google.com/store/apps/details?id=com.ajsoftworks.mainu"
   },
   {
     key: "mawid",

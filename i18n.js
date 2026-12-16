@@ -32,7 +32,7 @@ en: {
   mainu_tag: "Daily group voting game",
   mainu_desc: "“Who among us is most likely to…?” A new question every day for your group of friends. Everyone votes, then see the results and find out what your friends really think of you.",
   mainu_region: "🌍 Available worldwide",
-  mainu_f: ["A new question every day", "Play with groups of 3 or more", "Fun challenges: “How well do you know me?” and Friend Match", "Available in 7 languages"]
+  mainu_f: ["A new question every day", "Play with groups of 3 or more", "Fun challenges: “How well do you know me?” and Friend Match", "Available in 13 languages"]
 },
 he: {
   nav_ai: "סוכני AI", ai_h: "סוכני AI לעסק שלך", ai_p: "תבניות מוכנות של סוכני AI ל-n8n. הורדה מיידית, ייבוא בלחיצה ומדריך התקנה צעד אחר צעד.", ai_btn: "לכל סוכני ה-AI ב-Gumroad ←", ai_note: "הורדה מיידית · תשלום מאובטח דרך Gumroad", ai_buy: "לרכישה ←", ai_best: "הכי משתלם", ai_d1: "צ׳אט 24/7 באתר שעונה ללקוחות לפי מאגר הידע שלך.", ai_d2: "קובע תורים ביומן Google שלך, בלי כפילויות.", ai_d3: "מדרג כל ליד, שומר ב-Google Sheets ועונה במייל תוך שניות.", ai_d4: "כל 3 הסוכנים בחבילה אחת – חיסכון של 28$.",
@@ -66,7 +66,7 @@ he: {
   mainu_tag: "משחק הצבעה קבוצתי יומי",
   mainu_desc: "\"מי מאיתנו הכי סביר ש…?\" שאלה חדשה כל יום לקבוצת החברים שלכם. כולם מצביעים, ואז רואים את התוצאות ומגלים מה החברים באמת חושבים עליכם.",
   mainu_region: "🌍 זמינה בכל העולם",
-  mainu_f: ["שאלה חדשה כל יום", "משחקים בקבוצה של 3 ומעלה", "אתגרים מהנים: \"כמה אתה מכיר אותי?\" ו־Friend Match", "זמין ב־7 שפות"]
+  mainu_f: ["שאלה חדשה כל יום", "משחקים בקבוצה של 3 ומעלה", "אתגרים מהנים: \"כמה אתה מכיר אותי?\" ו־Friend Match", "זמין ב־13 שפות"]
 },
 ar: {
   nav_ai: "وكلاء الذكاء الاصطناعي", ai_h: "وكلاء ذكاء اصطناعي لعملك", ai_p: "قوالب جاهزة لوكلاء الذكاء الاصطناعي على n8n. تنزيل فوري واستيراد بنقرة واحدة ودليل إعداد خطوة بخطوة.", ai_btn: "جميع الوكلاء على Gumroad ←", ai_note: "تنزيل فوري · دفع آمن عبر Gumroad", ai_buy: "احصل عليه ←", ai_best: "الأوفر", ai_d1: "دردشة على موقعك على مدار الساعة تجيب العملاء من قاعدة معارفك.", ai_d2: "يحجز المواعيد في تقويم Google دون أي تكرار.", ai_d3: "يقيّم كل عميل محتمل ويحفظه في Google Sheets ويرد بالبريد خلال ثوانٍ.", ai_d4: "الوكلاء الثلاثة في حزمة واحدة – وفّر 28$.",
@@ -100,7 +100,7 @@ ar: {
   mainu_tag: "لعبة تصويت جماعية يومية",
   mainu_desc: "\"مَن منّا الأكثر احتمالاً أن…؟\" سؤال جديد كل يوم لمجموعة أصدقائك. الجميع يصوّت، ثم شاهدوا النتائج واكتشفوا رأي أصدقائكم الحقيقي فيكم.",
   mainu_region: "🌍 متوفر حول العالم",
-  mainu_f: ["سؤال جديد كل يوم", "العب مع مجموعة من 3 أشخاص أو أكثر", "تحديات ممتعة: \"كم تعرفني؟\" و Friend Match", "متوفر بـ 7 لغات"]
+  mainu_f: ["سؤال جديد كل يوم", "العب مع مجموعة من 3 أشخاص أو أكثر", "تحديات ممتعة: \"كم تعرفني؟\" و Friend Match", "متوفر بـ 13 لغات"]
 },
 es: {
   nav_ai: "Agentes IA", ai_h: "Agentes de IA para tu negocio", ai_p: "Plantillas de agentes de IA para n8n listas para usar. Descarga inmediata, importación en un clic y guía paso a paso.", ai_btn: "Ver todos los agentes en Gumroad →", ai_note: "Descarga inmediata · Pago seguro con Gumroad", ai_buy: "Obtener →", ai_best: "Mejor precio", ai_d1: "Chat 24/7 en tu web que responde con tu propia base de conocimiento.", ai_d2: "Reserva citas en tu Google Calendar sin duplicados.", ai_d3: "Puntúa cada lead, lo guarda en Google Sheets y responde por email en segundos.", ai_d4: "Los 3 agentes en un paquete: ahorra 28 $.",
@@ -134,7 +134,7 @@ es: {
   mainu_tag: "Juego de votación diario en grupo",
   mainu_desc: "“¿Quién de nosotros es más probable que…?” Una pregunta nueva cada día para tu grupo de amigos. Todos votan y luego descubren lo que sus amigos piensan de verdad.",
   mainu_region: "🌍 Disponible en todo el mundo",
-  mainu_f: ["Una pregunta nueva cada día", "Juega en grupos de 3 o más", "Retos divertidos: “¿Cuánto me conoces?” y Friend Match", "Disponible en 7 idiomas"]
+  mainu_f: ["Una pregunta nueva cada día", "Juega en grupos de 3 o más", "Retos divertidos: “¿Cuánto me conoces?” y Friend Match", "Disponible en 13 idiomas"]
 },
 fr: {
   nav_ai: "Agents IA", ai_h: "Des agents IA pour votre entreprise", ai_p: "Modèles d’agents IA n8n prêts à l’emploi. Téléchargement immédiat, import en un clic et guide pas à pas.", ai_btn: "Voir tous les agents sur Gumroad →", ai_note: "Téléchargement immédiat · Paiement sécurisé par Gumroad", ai_buy: "Obtenir →", ai_best: "Meilleure offre", ai_d1: "Un chat 24h/24 sur votre site qui répond grâce à votre base de connaissances.", ai_d2: "Prend les rendez-vous dans votre Google Agenda, sans doublon.", ai_d3: "Note chaque prospect, l’enregistre dans Google Sheets et répond par e-mail en quelques secondes.", ai_d4: "Les 3 agents en un pack – économisez 28 $.",
@@ -168,7 +168,7 @@ fr: {
   mainu_tag: "Jeu de vote quotidien entre amis",
   mainu_desc: "« Qui d'entre nous serait le plus susceptible de… ? » Une nouvelle question chaque jour pour votre groupe d'amis. Tout le monde vote, puis découvrez ce que vos amis pensent vraiment de vous.",
   mainu_region: "🌍 Disponible dans le monde entier",
-  mainu_f: ["Une nouvelle question chaque jour", "Jouez à partir de 3 personnes", "Défis amusants : « Me connais-tu vraiment ? » et Friend Match", "Disponible en 7 langues"]
+  mainu_f: ["Une nouvelle question chaque jour", "Jouez à partir de 3 personnes", "Défis amusants : « Me connais-tu vraiment ? » et Friend Match", "Disponible en 13 langues"]
 },
 de: {
   nav_ai: "KI-Agenten", ai_h: "KI-Agenten für Ihr Unternehmen", ai_p: "Sofort einsetzbare n8n-KI-Agenten-Vorlagen. Sofort-Download, Import mit einem Klick und Schritt-für-Schritt-Anleitung.", ai_btn: "Alle KI-Agenten auf Gumroad →", ai_note: "Sofort-Download · Sichere Zahlung über Gumroad", ai_buy: "Holen →", ai_best: "Bestes Angebot", ai_d1: "Ein 24/7-Website-Chat, der aus Ihrer eigenen Wissensdatenbank antwortet.", ai_d2: "Bucht Termine in Ihren Google Kalender – ohne Doppelbuchungen.", ai_d3: "Bewertet jeden Lead, speichert ihn in Google Sheets und antwortet in Sekunden per E-Mail.", ai_d4: "Alle 3 Agenten im Paket – 28 $ sparen.",
@@ -202,7 +202,7 @@ de: {
   mainu_tag: "Tägliches Gruppen-Abstimmungsspiel",
   mainu_desc: "„Wer von uns würde am ehesten …?“ Jeden Tag eine neue Frage für deine Freundesgruppe. Alle stimmen ab – dann seht ihr die Ergebnisse und erfahrt, was eure Freunde wirklich über euch denken.",
   mainu_region: "🌍 Weltweit verfügbar",
-  mainu_f: ["Jeden Tag eine neue Frage", "Spielbar ab 3 Personen", "Lustige Challenges: „Wie gut kennst du mich?“ und Friend Match", "In 7 Sprachen verfügbar"]
+  mainu_f: ["Jeden Tag eine neue Frage", "Spielbar ab 3 Personen", "Lustige Challenges: „Wie gut kennst du mich?“ und Friend Match", "In 13 Sprachen verfügbar"]
 },
 ru: {
   nav_ai: "ИИ-агенты", ai_h: "ИИ-агенты для вашего бизнеса", ai_p: "Готовые шаблоны ИИ-агентов для n8n. Мгновенная загрузка, импорт в один клик и пошаговая инструкция.", ai_btn: "Все ИИ-агенты на Gumroad →", ai_note: "Мгновенная загрузка · Безопасная оплата через Gumroad", ai_buy: "Купить →", ai_best: "Выгоднее всего", ai_d1: "Чат на сайте 24/7, который отвечает клиентам по вашей базе знаний.", ai_d2: "Записывает клиентов в ваш Google Календарь без накладок.", ai_d3: "Оценивает каждого лида, сохраняет в Google Sheets и отвечает по email за секунды.", ai_d4: "Все 3 агента в одном пакете — экономия 28 $.",
@@ -236,7 +236,7 @@ ru: {
   mainu_tag: "Ежедневная игра-голосование для компании",
   mainu_desc: "«Кто из нас скорее всего…?» Каждый день новый вопрос для вашей компании друзей. Все голосуют, а потом смотрят результаты и узнают, что друзья думают на самом деле.",
   mainu_region: "🌍 Доступно по всему миру",
-  mainu_f: ["Каждый день новый вопрос", "Играйте компанией от 3 человек", "Весёлые испытания: «Насколько хорошо ты меня знаешь?» и Friend Match", "Доступно на 7 языках"]
+  mainu_f: ["Каждый день новый вопрос", "Играйте компанией от 3 человек", "Весёлые испытания: «Насколько хорошо ты меня знаешь?» и Friend Match", "Доступно на 13 языках"]
 },
 tr: {
   nav_ai: "Yapay Zekâ Ajanları", ai_h: "İşletmeniz için yapay zekâ ajanları", ai_p: "Kullanıma hazır n8n yapay zekâ ajanı şablonları. Anında indirme, tek tıkla içe aktarma ve adım adım kılavuz.", ai_btn: "Tüm ajanlar Gumroad’da →", ai_note: "Anında indirme · Gumroad ile güvenli ödeme", ai_buy: "Satın al →", ai_best: "En avantajlı", ai_d1: "Kendi bilgi bankanızdan müşterilere yanıt veren 7/24 web sitesi sohbeti.", ai_d2: "Google Takvim’inize çakışma olmadan randevu alır.", ai_d3: "Her potansiyel müşteriyi puanlar, Google Sheets’e kaydeder ve saniyeler içinde e-postayla yanıtlar.", ai_d4: "3 ajan tek pakette – 28 $ tasarruf.",
@@ -270,7 +270,7 @@ tr: {
   mainu_tag: "Günlük grup oylama oyunu",
   mainu_desc: "“Aramızda kim en çok…?” Arkadaş grubunuz için her gün yeni bir soru. Herkes oy verir, ardından sonuçları görüp arkadaşlarınızın sizin hakkınızda gerçekte ne düşündüğünü öğrenirsiniz.",
   mainu_region: "🌍 Tüm dünyada kullanılabilir",
-  mainu_f: ["Her gün yeni bir soru", "3 veya daha fazla kişilik gruplarla oynayın", "Eğlenceli meydan okumalar: “Beni ne kadar tanıyorsun?” ve Friend Match", "7 dilde"]
+  mainu_f: ["Her gün yeni bir soru", "3 veya daha fazla kişilik gruplarla oynayın", "Eğlenceli meydan okumalar: “Beni ne kadar tanıyorsun?” ve Friend Match", "13 dilde"]
 },
 pt: {
   nav_ai: "Agentes de IA", ai_h: "Agentes de IA para o seu negócio", ai_p: "Modelos de agentes de IA para n8n prontos para usar. Download imediato, importação com um clique e guia passo a passo.", ai_btn: "Ver todos os agentes no Gumroad →", ai_note: "Download imediato · Pagamento seguro pelo Gumroad", ai_buy: "Obter →", ai_best: "Melhor oferta", ai_d1: "Chat 24/7 no seu site que responde com a sua própria base de conhecimento.", ai_d2: "Agenda horários no seu Google Agenda, sem duplicidade.", ai_d3: "Pontua cada lead, salva no Google Sheets e responde por e-mail em segundos.", ai_d4: "Os 3 agentes em um pacote – economize US$ 28.",
@@ -304,7 +304,7 @@ pt: {
   mainu_tag: "Jogo diário de votação em grupo",
   mainu_desc: "“Quem de nós tem mais chance de…?” Uma pergunta nova todo dia para o seu grupo de amigos. Todos votam e depois descobrem o que os amigos realmente pensam.",
   mainu_region: "🌍 Disponível no mundo todo",
-  mainu_f: ["Uma pergunta nova todo dia", "Jogue em grupos de 3 ou mais", "Desafios divertidos: “Quanto você me conhece?” e Friend Match", "Disponível em 7 idiomas"]
+  mainu_f: ["Uma pergunta nova todo dia", "Jogue em grupos de 3 ou mais", "Desafios divertidos: “Quanto você me conhece?” e Friend Match", "Disponível em 13 idiomas"]
 },
 zh: {
   nav_ai: "AI 智能体", ai_h: "为你的业务打造的 AI 智能体", ai_p: "开箱即用的 n8n AI 智能体模板。即时下载、一键导入，并附分步设置指南。", ai_btn: "在 Gumroad 查看全部 AI 智能体 →", ai_note: "即时下载 · 由 Gumroad 提供安全支付", ai_buy: "立即获取 →", ai_best: "最超值", ai_d1: "全天候网站聊天，根据你自己的知识库回答客户问题。", ai_d2: "自动在你的 Google 日历中预约，绝不重复预订。", ai_d3: "为每个潜在客户打分，保存到 Google 表格，并在几秒内邮件回复。", ai_d4: "3 个智能体一次打包——立省 28 美元。",
@@ -338,6 +338,6 @@ zh: {
   mainu_tag: "每日群组投票游戏",
   mainu_desc: "“我们之中谁最有可能……？”每天为你的朋友群推出一个新问题。大家一起投票，然后查看结果，看看朋友们到底怎么看你。",
   mainu_region: "🌍 全球可用",
-  mainu_f: ["每天一个新问题", "3 人及以上即可开玩", "趣味挑战：“你有多了解我？”和 Friend Match", "支持 7 种语言"]
+  mainu_f: ["每天一个新问题", "3 人及以上即可开玩", "趣味挑战：“你有多了解我？”和 Friend Match", "支持 13 种语言"]
 }
 };
