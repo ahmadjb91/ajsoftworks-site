@@ -3,104 +3,506 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>HoldOn — Protect your parents from scams | AJ Softworks</title>
-<meta name="description" content="HoldOn connects older parents with their family: one tap to check 'is it really you?', a scam-message checker, a daily I'm OK and an SOS button. By AJ Softworks.">
-<link rel="canonical" href="https://ajsoftworks.com/holdon">
-<meta property="og:title" content="HoldOn — Protect your parents from scams">
-<meta property="og:description" content="One tap to ask the family 'is it really you?' before sending money. Scam checker, daily I'm OK and SOS.">
-<meta property="og:image" content="https://ajsoftworks.com/holdon/icon-512.png">
-<meta property="og:url" content="https://ajsoftworks.com/holdon">
-<link rel="icon" type="image/png" href="icon-192.png">
+<title>HoldOn – Protect Your Parents from Phone Scams &amp; AI Voice Scams</title>
+<meta name="description" content="Stop scam calls before your parents send money. One tap asks the real family member “Is it really you?”, plus an AI scam-message checker, a daily “I&#x27;m OK” and SOS. iPhone &amp; Android, 8 languages.">
+<link rel="canonical" href="https://ajsoftworks.com/holdon/">
+<meta property="og:title" content="HoldOn – Is it really you? Stop scams against your parents">
+<meta property="og:description" content="One tap asks the real family member before your parents send money. Scam checker, daily I'm OK and SOS. iPhone & Android, 8 languages.">
+<meta property="og:url" content="https://ajsoftworks.com/holdon/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://ajsoftworks.com/holdon/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ajsoftworks.com/holdon/og.jpg">
+<meta name="apple-itunes-app" content="app-id=6851075004">
+<link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="icon-192.png">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Heebo:wght@400;700;800&family=Noto+Sans+Arabic:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Heebo:wght@400;500;700;800&family=Noto+Sans+Arabic:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
-  :root{--bg:#0b1120;--card:#141f36;--line:#22304d;--text:#e6ecf5;--muted:#94a3b8;--accent:#3ec8c4;--warm:#ffb547}
+  :root{
+    --bg:#0b1120; --bg2:#111a2e; --card:#141f36; --line:#22304d;
+    --text:#e6ecf5; --muted:#94a3b8; --accent:#3ec8c4; --accent2:#2a6be6;
+    --ok:#34d399; --soon:#fbbf24; --radius:18px;
+  }
   *{box-sizing:border-box;margin:0;padding:0}
-  body{font-family:Inter,Heebo,'Noto Sans Arabic',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
-  [lang=he] body,[lang=he]{font-family:Heebo,system-ui,sans-serif}
-  [lang=ar] body,[lang=ar]{font-family:'Noto Sans Arabic',system-ui,sans-serif}
-  .wrap{max-width:860px;margin:0 auto;padding:28px 22px 70px}
-  a{color:var(--accent)}
-  header{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:34px;flex-wrap:wrap}
-  header a.home{color:var(--muted);text-decoration:none;font-weight:600}
-  .langs{display:flex;gap:6px}
-  .langs button{background:none;border:1px solid var(--line);border-radius:10px;padding:5px 11px;color:var(--text);font:inherit;font-size:.88rem;cursor:pointer}
-  .langs button.on{border-color:var(--accent);color:var(--accent)}
-  .hero{text-align:center;margin-bottom:34px}
-  .hero img{width:112px;height:112px;border-radius:26px;box-shadow:0 10px 40px #0008;margin-bottom:18px}
-  h1{font-size:2.4rem;font-weight:800;line-height:1.2;margin-bottom:10px}
-  h1 span{color:var(--warm)}
-  .sub{color:#cfd8e6;font-size:1.15rem;max-width:620px;margin:0 auto 22px}
-  .stores{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
-  .badge{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:10px 18px;font-weight:600}
-  .badge small{display:block;color:var(--muted);font-weight:400;font-size:.8rem}
-  .invite{background:linear-gradient(135deg,#123a45,#141f36);border:1px solid var(--accent);border-radius:18px;padding:22px 24px;margin-bottom:28px}
-  .invite h2{font-size:1.25rem;margin-bottom:6px}
-  .invite p{color:#cfd8e6}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-bottom:30px}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
-  .card .ic{font-size:1.7rem;margin-bottom:6px}
-  .card h3{font-size:1.08rem;margin-bottom:4px}
-  .card p{color:#cfd8e6;font-size:.96rem}
-  footer{color:var(--muted);font-size:.9rem;text-align:center;border-top:1px solid var(--line);padding-top:22px}
-  footer a{margin:0 8px}
-  [dir=rtl]{text-align:right}
-  [dir=rtl] .hero,[dir=rtl] footer{text-align:center}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,Heebo,'Noto Sans Arabic',system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  html[lang=he] body{font-family:Heebo,Inter,system-ui,sans-serif}
+  html[lang=ar] body{font-family:'Noto Sans Arabic',Inter,system-ui,sans-serif}
+  html[dir=rtl] h1,html[dir=rtl] h2,html[dir=rtl] .section-head h2{letter-spacing:0}
+  .nav-right{display:flex;align-items:center;gap:22px}
+  .lang{background:var(--bg2);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:7px 10px;font:inherit;font-size:.88rem;cursor:pointer}
+  .lang:focus{outline:2px solid var(--accent);outline-offset:1px}
+  h1{direction:ltr;unicode-bidi:isolate}
+  html[dir=rtl] .hero-text h1{text-align:right}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+
+  /* nav */
+  header{position:sticky;top:0;z-index:10;background:rgba(11,17,32,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.1rem;letter-spacing:-.01em}
+  .logo-mark{width:34px;height:34px;border-radius:9px;display:block}
+  .nav-links{display:flex;gap:28px;font-size:.95rem;color:var(--muted)}
+  .nav-links a:hover{color:var(--text)}
+
+  /* hero */
+  .hero{padding:90px 0 80px;position:relative;overflow:hidden}
+  .hero-grid{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:40px;position:relative}
+  .hero-art{display:grid;place-items:center;position:relative}
+  .hero-art::before{content:"";position:absolute;width:115%;aspect-ratio:1;border-radius:50%;background:radial-gradient(closest-side,rgba(62,200,196,.22),transparent 70%)}
+  .hero-art img{width:min(340px,80%);position:relative;transform:rotate(-6deg);filter:drop-shadow(0 30px 60px rgba(42,107,230,.35));animation:float 6s ease-in-out infinite}
+  @keyframes float{50%{transform:rotate(-6deg) translateY(-12px)}}
+  .chips{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 30px;position:relative}
+  .chip{padding:6px 18px;border:1.5px solid rgba(62,200,196,.5);border-radius:999px;color:var(--accent);font-weight:600;font-size:.92rem}
+  .hero::before{content:"";position:absolute;inset:-40% -20% auto;height:620px;background:radial-gradient(closest-side,rgba(62,200,196,.16),transparent),radial-gradient(closest-side at 70% 40%,rgba(42,107,230,.16),transparent);pointer-events:none}
+  .eyebrow{display:inline-block;padding:6px 14px;border:1px solid var(--line);border-radius:999px;font-size:.82rem;color:var(--muted);margin-bottom:22px;position:relative}
+  h1{font-size:clamp(2.3rem,5.5vw,4rem);line-height:1.08;letter-spacing:-.03em;font-weight:800;position:relative}
+  h1 span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero p{max-width:560px;margin:20px 0 24px;color:var(--muted);font-size:1.12rem;position:relative}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:13px 24px;border-radius:12px;font-weight:600;font-size:.97rem;transition:transform .15s,background .15s,border-color .15s}
+  .btn-primary{background:var(--text);color:var(--bg)}
+  .btn-primary:hover{transform:translateY(-2px)}
+  .btn-ghost{border:1px solid var(--line);color:var(--text);margin-inline-start:10px}
+  .btn-ghost:hover{border-color:var(--muted)}
+
+  /* sections */
+  section{padding:90px 0}
+  .section-head{text-align:center;margin-bottom:52px}
+  .section-head h2{font-size:clamp(1.8rem,3.5vw,2.5rem);letter-spacing:-.02em;font-weight:800}
+  .section-head p{color:var(--muted);margin-top:10px}
+
+  /* apps */
+  .apps{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+  .app{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:30px;display:flex;flex-direction:column;transition:transform .2s,border-color .2s}
+  .app:hover{transform:translateY(-4px);border-color:#33466e}
+  .app-top{display:flex;align-items:center;gap:16px;margin-bottom:18px}
+  .app-icon{width:60px;height:60px;border-radius:15px;display:grid;place-items:center;flex-shrink:0}
+  .app-icon svg{width:30px;height:30px}
+  .app h3{font-size:1.35rem;font-weight:700}
+  .tag{font-size:.78rem;color:var(--muted)}
+  .app p{color:var(--muted);font-size:.97rem;margin-bottom:18px}
+  .features{list-style:none;margin-bottom:24px;display:grid;gap:7px}
+  .features li{font-size:.92rem;padding-inline-start:24px;position:relative}
+  .features li::before{content:"✓";position:absolute;inset-inline-start:0;color:var(--accent);font-weight:700}
+  .stores{margin-top:auto;display:flex;flex-wrap:wrap;gap:10px}
+  .store{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:10px;font-size:.85rem;font-weight:600;border:1px solid var(--line);background:var(--bg2)}
+  a.store:hover{border-color:var(--accent)}
+  .store svg{width:16px;height:16px}
+  .dot{width:8px;height:8px;border-radius:50%}
+  .dot.ok{background:var(--ok)} .dot.soon{background:var(--soon)}
+  .store.soon{color:var(--muted)}
+  .region{font-size:.82rem;color:var(--muted);margin:-8px 0 14px}
+  .apps{max-width:820px;margin:0 auto}
+
+  /* about */
+  .about{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .values{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px}
+  .value{padding:26px;border-radius:var(--radius);border:1px solid var(--line);background:var(--card)}
+  .value .ico{font-size:1.6rem;margin-bottom:10px}
+  .value h4{font-size:1.05rem;margin-bottom:6px}
+  .value p{color:var(--muted);font-size:.93rem}
+
+  /* contact */
+  .contact-box{max-width:680px;margin:0 auto;text-align:center;padding:52px 32px;border-radius:24px;border:1px solid var(--line);background:linear-gradient(160deg,rgba(62,200,196,.08),rgba(42,107,230,.08))}
+  .contact-box h2{font-size:clamp(1.7rem,3.2vw,2.3rem);font-weight:800;letter-spacing:-.02em}
+  .contact-box p{color:var(--muted);margin:12px 0 28px}
+  .email{font-size:1.1rem}
+
+  /* footer */
+  footer{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);font-size:.88rem}
+  .foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:center}
+  .foot-links{display:flex;flex-wrap:wrap;gap:20px}
+  .foot-links a:hover{color:var(--text)}
+  .follow{margin:30px 0 12px !important;font-size:.9rem;text-transform:uppercase;letter-spacing:.08em}
+  .social{display:flex;justify-content:center;gap:14px}
+  .social a{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);background:var(--bg2);color:var(--text);transition:transform .15s,border-color .15s,color .15s}
+  .social a:hover{transform:translateY(-2px);border-color:var(--accent);color:var(--accent)}
+  .social svg{width:20px;height:20px}
+  .social.small{gap:10px}
+  .social.small a{width:34px;height:34px}
+  .social.small svg{width:16px;height:16px}
+  .foot-right{display:flex;flex-wrap:wrap;align-items:center;gap:22px}
+  html[dir=rtl] .follow{letter-spacing:0;text-transform:none}
+
+  @media (max-width:640px){
+    .nav-links{display:none}
+    .hero{padding:56px 0 64px;text-align:center}
+    .hero-grid{grid-template-columns:1fr}
+    .hero-art{order:-1}
+    .hero-art img{width:180px}
+    .hero p{margin-left:auto;margin-right:auto}
+    .chips{justify-content:center}
+    .btn-ghost{margin:12px 0 0}
+    html[dir=rtl] .hero-text h1{text-align:center}
+    section{padding:70px 0}
+  }
+
+  .page-hero{padding:56px 0 40px;text-align:center;position:relative}
+  .page-hero::before{content:"";position:absolute;inset:-30% -20% auto;height:520px;background:radial-gradient(closest-side,rgba(62,200,196,.16),transparent);pointer-events:none}
+  .app-badge{width:88px;height:88px;border-radius:22px;display:grid;place-items:center;margin:0 auto 22px;background:linear-gradient(135deg,#0ea5e9,#6366f1);box-shadow:0 20px 50px rgba(42,107,230,.35);position:relative}
+  .app-badge svg{width:44px;height:44px}
+  .page-hero h1{font-size:clamp(1.9rem,6vw,3.2rem);line-height:1.12;letter-spacing:-.025em;font-weight:800;max-width:820px;margin:0 auto;position:relative}
+  .page-hero .intro{max-width:640px;margin:18px auto 26px;color:var(--muted);font-size:1.08rem;position:relative}
+  .stores.cta{justify-content:center;margin-top:0;position:relative}
+  .stores.cta .store{padding:13px 20px;font-size:.98rem;border-radius:12px}
+  .stores.cta .store svg{width:20px;height:20px}
+  .shots{display:grid;grid-template-columns:1fr;gap:16px;margin:8px 0 0}
+  .shots img{width:100%;height:auto;border-radius:16px;border:1px solid var(--line);display:block}
+  @media (min-width:760px){.shots{grid-template-columns:repeat(3,1fr)}}
+  .content{max-width:760px;margin:0 auto}
+  .block{padding:44px 0;border-top:1px solid var(--line)}
+  .block h2{font-size:clamp(1.4rem,4vw,1.9rem);letter-spacing:-.015em;font-weight:800;margin-bottom:14px}
+  .block p{color:var(--muted);font-size:1.02rem}
+  .checks{list-style:none;display:grid;gap:10px;margin-top:6px}
+  .checks li{padding-inline-start:28px;position:relative;font-size:1rem}
+  .checks li::before{content:"✓";position:absolute;inset-inline-start:0;color:var(--accent);font-weight:800}
+  .table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;margin-top:6px}
+  table{width:100%;border-collapse:collapse;font-size:.95rem;min-width:520px}
+  th,td{padding:12px 14px;text-align:start;border-bottom:1px solid var(--line);vertical-align:top}
+  thead th{background:var(--bg2);font-weight:700}
+  tbody th{font-weight:600;color:var(--muted)}
+  td.us{color:var(--text);font-weight:600}
+  tr:last-child th,tr:last-child td{border-bottom:none}
+  .faq details{border:1px solid var(--line);border-radius:12px;background:var(--card);padding:14px 18px;margin-bottom:10px}
+  .faq summary{cursor:pointer;font-weight:700;list-style:none}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";float:right;color:var(--accent);font-weight:800}
+  .faq details[open] summary::after{content:"−"}
+  .faq details p{margin-top:10px}
+  .final{text-align:center;padding:48px 0 64px;border-top:1px solid var(--line)}
+  .back{color:var(--muted);font-size:.92rem}
+  .back:hover{color:var(--text)}
+  .page-hero h1{direction:inherit}
+  html[dir=rtl] .faq summary::after{float:left}
+  html[dir=rtl] .back{direction:rtl}
+  html[lang=zh] body{font-family:Inter,"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif}
+  @media (max-width:640px){.nav-right{gap:10px}.back{display:none}}
+  .table-wrap{max-width:100%}
+  .page-hero{overflow:hidden}
+  body{overflow-x:hidden}
+
+  /* HoldOn page */
+  .app-badge{background:linear-gradient(135deg,#2462e9,#1d3aa0);box-shadow:0 20px 50px rgba(36,98,233,.4)}
+  .app-badge img{width:100%;height:100%;border-radius:inherit;display:block}
+  .shots.portrait{max-width:880px;margin-left:auto;margin-right:auto}
+  .shots.portrait img{max-width:300px;margin:0 auto}
+  @media(min-width:720px){.shots.portrait{grid-template-columns:repeat(3,1fr)}.shots.portrait img{max-width:none}}
+  .disclaimer{color:var(--muted);font-size:.92rem}
+  .invite{max-width:760px;margin:34px auto 0;background:linear-gradient(135deg,#123a45,var(--card));border:1px solid var(--accent);border-radius:var(--radius);padding:22px 24px}
+  .invite h2{font-size:1.2rem;font-weight:800;margin-bottom:6px}
+  .invite p{color:var(--muted)}
+  .steps{list-style:none;counter-reset:s;display:grid;gap:14px;margin-top:6px}
+  .steps li{counter-increment:s;position:relative;padding-inline-start:44px;font-size:1rem}
+  .steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--accent2);color:#fff;font-weight:800;display:grid;place-items:center;font-size:.9rem}
+  .foot-links a{margin-inline-start:14px}
 </style>
 </head>
 <body>
-<div class="wrap">
+
 <header>
-  <a class="home" href="/">← AJ Softworks</a>
-  <div class="langs"><button data-l="en">English</button><button data-l="he">עברית</button><button data-l="ar">العربية</button></div>
+  <div class="wrap">
+    <nav>
+      <a href="/" class="logo" dir="ltr"><img class="logo-mark" src="/icon.png" alt="AJ Softworks logo">AJ <span style="color:var(--accent)">Softworks</span></a>
+      <div class="nav-right"><a href="/#apps" class="back" data-v="back">← All apps</a><select class="lang" id="lang" aria-label="Language"></select></div>
+    </nav>
+  </div>
 </header>
 
-<div class="hero">
-  <img src="icon-512.png" alt="HoldOn app icon" width="112" height="112">
-  <h1 data-t="h1">Is it <span>really</span> you?</h1>
-  <p class="sub" data-t="sub">Scammers pretend to be family. HoldOn lets your parents check with one tap before they send money or share a code, and keeps the whole family close.</p>
-  <div class="stores">
-    <div class="badge">Google Play<small data-t="soon">Coming soon</small></div>
-    <div class="badge">App Store<small data-t="soon">Coming soon</small></div>
+<main>
+  <section class="page-hero">
+    <div class="wrap">
+      <div class="app-badge"><img src="icon-512.png" alt="HoldOn app icon" width="96" height="96"></div>
+      <h1 data-v="h1">Stop scam calls before your parents send money</h1>
+      <p class="intro" data-v="intro">Scammers can now copy a loved one&#x27;s voice from a few seconds of video. HoldOn gives your parents one big button that asks the real family member “Is it really you?”, and the answer comes back in seconds. It also checks scam messages, adds a pause before sending money, and includes a daily “I&#x27;m OK” and SOS. Free to use, for iPhone and Android, in 8 languages.</p>
+      <div class="stores cta">
+        <a class="store" href="https://apps.apple.com/app/id6851075004" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.1.1 2.3-.6 3-1.5z"/></svg>App Store</a>
+        <a class="store" href="https://play.google.com/store/apps/details?id=com.ajsoftworks.isityou" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 1.8c-.3.3-.4.7-.4 1.2v18c0 .5.1.9.4 1.2l10-10.2-10-10.2zm11.1 11.3 2.8 2.8-11.9 6.8 9.1-9.6zm0-2.2L5.6 1.3l11.9 6.8-2.8 2.8zm5.6 3.1-2.9 1.7-3.1-3.1 3.1-3.1 2.9 1.7c.9.5.9 2.3 0 2.8z"/></svg>Google Play</a>
+      </div>
+      <div class="invite" id="invite"><h2 data-v="inv_h">Did your family send you an invite?</h2><p data-v="inv_p">Install HoldOn, choose “My family invited me” and type the code from the message. That&#x27;s it, you&#x27;re connected.</p></div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="shots portrait">
+      <img src="img/holdon-home.webp" width="480" height="1065" loading="lazy" alt="HoldOn home screen for a parent with the big “Is it really you?” button" data-alt="alt1"><img src="img/holdon-verify.webp" width="480" height="1065" loading="lazy" alt="A family member receiving “Mom is asking: is it really you?” with Yes and No buttons" data-alt="alt2"><img src="img/holdon-scam-check.webp" width="480" height="1065" loading="lazy" alt="HoldOn scam message checker showing “This looks like a scam” with reasons" data-alt="alt3">
+    </div>
   </div>
-</div>
 
-<div class="invite" id="invite">
-  <h2 data-t="inv_h">Did your family send you an invite?</h2>
-  <p data-t="inv_p">Install HoldOn on your phone, choose "My family invited me" and type the code from the message. That's it — you're connected.</p>
-</div>
+  <div class="wrap content">
+    <section class="block">
+      <h2 data-v="why_h">Why your family needs a scam check button</h2>
+      <p data-v="why_p">Fake-relative calls, the “grandparent scam” and fake bank calls all work the same way: panic, no time to think, and “don&#x27;t tell anyone”. AI voice cloning now makes the voice sound real. The safest answer is simple: before any money moves, ask the real person. HoldOn turns that into one tap, so it actually happens.</p>
+    </section>
 
-<div class="grid">
-  <div class="card"><div class="ic">📞</div><h3 data-t="f1h">"Is it really you?"</h3><p data-t="f1p">A strange call or message asking for money? One tap asks the family, and the real person answers in seconds.</p></div>
-  <div class="card"><div class="ic">🔍</div><h3 data-t="f2h">Scam checker</h3><p data-t="f2p">Paste a message, a link, a phone number or a screenshot and get a clear answer: safe, suspicious or scam.</p></div>
-  <div class="card"><div class="ic">🔑</div><h3 data-t="f3h">Family code word</h3><p data-t="f3p">A secret word only your family knows, plus short practice drills, so a fake voice can't fool anyone.</p></div>
-  <div class="card"><div class="ic">💚</div><h3 data-t="f4h">Daily "I'm OK"</h3><p data-t="f4p">One tap a day lets everyone know all is well. If it's missed, the family gets a gentle alert.</p></div>
-  <div class="card"><div class="ic">🆘</div><h3 data-t="f5h">SOS and help</h3><p data-t="f5p">Hold the SOS button to alert the family with your location, or ask for help with the phone.</p></div>
-  <div class="card"><div class="ic">🌍</div><h3 data-t="f6h">8 languages</h3><p data-t="f6p">English, العربية, עברית, Русский, Español, Français, Deutsch and Türkçe. Large text, simple screens.</p></div>
-</div>
+    <section class="block">
+      <h2 data-v="how_h">How it works</h2>
+        <ol class="steps">
+          <li data-v="how.0">You install HoldOn, create your family and get a short invite code.</li>
+          <li data-v="how.1">Your parent installs HoldOn and types the code. Brothers, sisters and grandchildren can join too.</li>
+          <li data-v="how.2">A suspicious call comes in. Your parent taps “Is it really you?”, and the real family member gets a notification and answers “Yes, it&#x27;s me” or “No, it&#x27;s a scam!”.</li>
+          <li data-v="how.3">If nobody answers in time, the next family member is asked, and your parent sees exactly what to do: don&#x27;t send money, hang up and call back on a number they know.</li>
+        </ol>
+    </section>
+
+    <section class="block">
+      <h2 data-v="feat_h">Everything in one simple app</h2>
+        <ul class="checks">
+          <li data-v="feat.0">“Is it really you?”: check any call or message with the real person in seconds</li>
+          <li data-v="feat.1">Scam message checker: paste an SMS, WhatsApp message or email, or share a screenshot, and get a clear Scam, Careful or OK answer, read aloud</li>
+          <li data-v="feat.2">Spots fake websites, hidden links and premium-rate numbers, even without internet</li>
+          <li data-v="feat.3">About to send money? A 10-minute pause, four honest questions and a heads-up to the family</li>
+          <li data-v="feat.4">Family code word: a secret word to test anyone who claims to be family</li>
+          <li data-v="feat.5">Daily “I&#x27;m OK”: one tap each morning, and the family is told if it doesn&#x27;t come</li>
+          <li data-v="feat.6">SOS and “I don&#x27;t feel well”: hold for 2 seconds to alert the family with your location</li>
+          <li data-v="feat.7">Practice scams: send your parent a safe fake scam so the right reaction becomes a habit</li>
+        </ul>
+    </section>
+
+    <section class="block">
+      <h2 data-v="ai_h">An AI scam checker that speaks your parent&#x27;s language</h2>
+      <p data-v="ai_p">With Family Plus, the message checker uses AI to explain in plain words, in your parent&#x27;s own language, why a message looks like a scam and what to do next. Without a subscription, the built-in checker still works on the phone, with no internet needed.</p>
+    </section>
+
+    <section class="block">
+      <h2 data-v="priv_h">Private by design</h2>
+      <p data-v="priv_p">HoldOn never listens to calls and never reads messages on its own. A message is checked only when your parent chooses to check it. Location is shared only when SOS is pressed. No ads, no selling data, and you can delete your account and data from the app at any time.</p>
+    </section>
+
+    <section class="block">
+      <h2 data-v="cmp_h">HoldOn vs. just telling them to be careful</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th></th><th>HoldOn</th><th data-v="cmp_other">Warnings and call blockers</th></tr></thead>
+          <tbody>
+            <tr><th scope="row" data-v="rows.0.0">When a scammer calls</th><td class="us" data-v="rows.0.1">One tap reaches the real family member</td><td data-v="rows.0.2">Your parent decides alone, under pressure</td></tr>
+            <tr><th scope="row" data-v="rows.1.0">Fake messages and links</th><td class="us" data-v="rows.1.1">A clear answer, explained and read aloud</td><td data-v="rows.1.2">Easy to miss</td></tr>
+            <tr><th scope="row" data-v="rows.2.0">Before sending money</th><td class="us" data-v="rows.2.1">A built-in pause and a heads-up to the family</td><td data-v="rows.2.2">Nothing slows down a rushed transfer</td></tr>
+            <tr><th scope="row" data-v="rows.3.0">Daily check-in and SOS</th><td class="us" data-v="rows.3.1">Included</td><td data-v="rows.3.2">Separate apps, if any</td></tr>
+            <tr><th scope="row" data-v="rows.4.0">Languages</th><td class="us" data-v="rows.4.1">8 languages, large text</td><td data-v="rows.4.2">Often English only</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="block">
+      <h2 data-v="price_h">Pricing</h2>
+      <p data-v="price_p">HoldOn is free: “Is it really you?”, the daily “I&#x27;m OK”, SOS, the pause before sending money and emergency help never cost anything. Family Plus adds AI message and screenshot checks, practice scams, more family members and a weekly summary for $4.99 a month or $39.99 a year, with a 7-day free trial. One subscription covers the whole family, and the parent never pays. Prices may differ by country.</p>
+    </section>
+
+    <section class="block">
+      <h2 data-v="lang_h">Available in 8 languages</h2>
+      <p data-v="lang_p">English, Hebrew, Arabic, Russian, Spanish, French, German and Turkish. Every family member uses their own language, with large text and simple screens made for older adults.</p>
+    </section>
+
+    <section class="block faq">
+      <h2 data-v="faq_h">Frequently asked questions</h2>
+      <details open><summary data-v="faq.0.0">Is HoldOn free?</summary><p data-v="faq.0.1">Yes. The core protection is free forever. Family Plus is an optional subscription paid by a family member, never by the parent.</p></details>
+      <details><summary data-v="faq.1.0">Does it work on iPhone and Android?</summary><p data-v="faq.1.1">Yes. HoldOn is on the App Store and Google Play, and family members can use different phones.</p></details>
+      <details><summary data-v="faq.2.0">Does HoldOn listen to my parent&#x27;s calls?</summary><p data-v="faq.2.1">No. HoldOn never records or listens to calls and never reads messages on its own. It checks a message only when your parent pastes or shares it.</p></details>
+      <details><summary data-v="faq.3.0">What if nobody in the family answers?</summary><p data-v="faq.3.1">HoldOn asks the next family member. If still nobody answers, your parent sees clear steps: don&#x27;t send money, hang up, and call the person back on a number they already know.</p></details>
+      <details><summary data-v="faq.4.0">Can more than one family member join?</summary><p data-v="faq.4.1">Yes. With Family Plus, brothers, sisters and grandchildren can all join as a second and third line of protection.</p></details>
+      <details><summary data-v="faq.5.0">Does it work without internet?</summary><p data-v="faq.5.1">The home screen, emergency numbers and the built-in message checker work offline. Asking the family and sending alerts need an internet connection.</p></details>
+      <details><summary data-v="faq.6.0">How do I join my family on HoldOn?</summary><p data-v="faq.6.1">Install HoldOn, choose “My family invited me” and type the 6-character code from the invite.</p></details>
+    </section>
+
+    <section class="block">
+      <p class="disclaimer" data-v="note">HoldOn helps families check suspicious calls and messages and stay in touch. It is not an emergency service and does not replace the police or emergency services. In an emergency, call your local emergency number.</p>
+    </section>
+  </div>
+
+  <section class="final">
+    <div class="wrap">
+      <div class="stores cta">
+        <a class="store" href="https://apps.apple.com/app/id6851075004" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.1.1 2.3-.6 3-1.5z"/></svg>App Store</a>
+        <a class="store" href="https://play.google.com/store/apps/details?id=com.ajsoftworks.isityou" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 1.8c-.3.3-.4.7-.4 1.2v18c0 .5.1.9.4 1.2l10-10.2-10-10.2zm11.1 11.3 2.8 2.8-11.9 6.8 9.1-9.6zm0-2.2L5.6 1.3l11.9 6.8-2.8 2.8zm5.6 3.1-2.9 1.7-3.1-3.1 3.1-3.1 2.9 1.7c.9.5.9 2.3 0 2.8z"/></svg>Google Play</a>
+      </div>
+    </div>
+  </section>
+</main>
 
 <footer>
-  <p><a href="privacy/" data-t="priv">Privacy Policy</a> · <a href="terms/" data-t="terms">Terms of Use</a> · <a href="mailto:ajsoftworks@ajsoftworks.com">ajsoftworks@ajsoftworks.com</a></p>
-  <p style="margin-top:8px">© 2026 AJ Softworks</p>
+  <div class="wrap foot">
+    <div data-v="copy">© 2026 AJ Softworks. All rights reserved.</div>
+    <div class="foot-right"><div class="social small" dir="ltr">
+          <a href="https://www.facebook.com/AJSoftworks" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.4c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.2H7.3V14h2.8v8h3.4z"/></svg></a>
+          <a href="https://www.instagram.com/ajsoftworks" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+          <a href="https://www.youtube.com/@AJSoftworks" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15V9l5.2 3L10 15z"/></svg></a>
+        </div>
+    <div class="foot-links"><a href="/" data-v="home">Home</a><a href="privacy/" data-v="priv">Privacy Policy</a><a href="terms/" data-v="terms">Terms of Use</a><a href="mailto:ajsoftworks@ajsoftworks.com" data-v="contact">Contact</a></div></div>
+  </div>
 </footer>
-</div>
-<script>
-const T={
-he:{h1:'זה <span>באמת</span> אתה?',sub:'נוכלים מתחזים לבני משפחה. עם HoldOn ההורים בודקים בלחיצה אחת לפני שהם שולחים כסף או מוסרים קוד, וכל המשפחה נשארת קרובה.',soon:'בקרוב',inv_h:'המשפחה שלך שלחה לך הזמנה?',inv_p:'מתקינים את HoldOn בטלפון, בוחרים "המשפחה שלי הזמינה אותי" ומקלידים את הקוד מההודעה. זהו, אתם מחוברים.',f1h:'"זה באמת אתה?"',f1p:'שיחה או הודעה מוזרה שמבקשת כסף? לחיצה אחת שואלת את המשפחה, והאדם האמיתי עונה תוך שניות.',f2h:'בודק הונאות',f2p:'מדביקים הודעה, קישור, מספר טלפון או צילום מסך, ומקבלים תשובה ברורה: בטוח, חשוד או הונאה.',f3h:'מילת קוד משפחתית',f3p:'מילה סודית שרק המשפחה מכירה, ותרגולים קצרים, כדי שקול מזויף לא יוכל לרמות אף אחד.',f4h:'"אני בסדר" יומי',f4p:'לחיצה אחת ביום מעדכנת את כולם שהכול טוב. אם היא לא מגיעה, המשפחה מקבלת התראה עדינה.',f5h:'SOS ועזרה',f5p:'לחיצה ארוכה על SOS מתריעה למשפחה עם המיקום, ואפשר גם לבקש עזרה עם הטלפון.',f6h:'8 שפות',f6p:'English, العربية, עברית, Русский, Español, Français, Deutsch ו-Türkçe. טקסט גדול ומסכים פשוטים.',priv:'מדיניות פרטיות',terms:'תנאי שימוש'},
-ar:{h1:'هل هذا <span>أنت حقًا</span>؟',sub:'المحتالون ينتحلون صفة أفراد العائلة. مع HoldOn يتحقق الوالدان بلمسة واحدة قبل إرسال المال أو مشاركة أي رمز، وتبقى العائلة كلها قريبة.',soon:'قريبًا',inv_h:'هل أرسلت لك عائلتك دعوة؟',inv_p:'ثبّت HoldOn على هاتفك، واختر "عائلتي دعتني" واكتب الرمز من الرسالة. هذا كل شيء، أنتم متصلون.',f1h:'"هل هذا أنت حقًا؟"',f1p:'مكالمة أو رسالة غريبة تطلب المال؟ لمسة واحدة تسأل العائلة، والشخص الحقيقي يجيب خلال ثوانٍ.',f2h:'فاحص الاحتيال',f2p:'الصق رسالة أو رابطًا أو رقم هاتف أو لقطة شاشة واحصل على إجابة واضحة: آمن أو مشبوه أو احتيال.',f3h:'كلمة سر عائلية',f3p:'كلمة سرية لا يعرفها إلا أفراد العائلة، مع تمارين قصيرة، حتى لا يخدع صوت مزيف أحدًا.',f4h:'"أنا بخير" يوميًا',f4p:'لمسة واحدة في اليوم تطمئن الجميع. وإذا لم تصل، تتلقى العائلة تنبيهًا لطيفًا.',f5h:'SOS ومساعدة',f5p:'اضغط مطولًا على زر SOS لتنبيه العائلة مع موقعك، أو اطلب المساعدة في استخدام الهاتف.',f6h:'8 لغات',f6p:'English، العربية، עברית، Русский، Español، Français، Deutsch و Türkçe. خط كبير وشاشات بسيطة.',priv:'سياسة الخصوصية',terms:'شروط الاستخدام'}
-};
-const EN={};document.querySelectorAll('[data-t]').forEach(e=>EN[e.dataset.t]=e.innerHTML);
-function setLang(l){
-  const d=l==='en'?EN:Object.assign({},EN,T[l]);
-  document.querySelectorAll('[data-t]').forEach(e=>e.innerHTML=d[e.dataset.t]);
-  document.documentElement.lang=l;document.documentElement.dir=(l==='he'||l==='ar')?'rtl':'ltr';
-  document.querySelectorAll('.langs button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));
-  try{localStorage.setItem('iiy_lang',l)}catch(e){}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "HoldOn",
+  "alternateName": "HoldOn: Family Scam Shield",
+  "applicationCategory": "LifestyleApplication",
+  "operatingSystem": "iOS, Android",
+  "description": "Family safety app that stops phone and text scams: one tap asks the real family member \"Is it really you?\", plus a scam-message checker, a daily \"I'm OK\" and SOS. 8 languages.",
+  "inLanguage": [
+    "en",
+    "he",
+    "ar",
+    "ru",
+    "es",
+    "fr",
+    "de",
+    "tr"
+  ],
+  "offers": [
+    {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD",
+      "description": "Free: Is it really you?, daily I'm OK, SOS, money pause and emergency help."
+    },
+    {
+      "@type": "Offer",
+      "price": "4.99",
+      "priceCurrency": "USD",
+      "description": "Family Plus monthly subscription, 7-day free trial."
+    },
+    {
+      "@type": "Offer",
+      "price": "39.99",
+      "priceCurrency": "USD",
+      "description": "Family Plus yearly subscription, 7-day free trial."
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "AJ Softworks",
+    "url": "https://ajsoftworks.com"
+  },
+  "downloadUrl": [
+    "https://apps.apple.com/app/id6851075004",
+    "https://play.google.com/store/apps/details?id=com.ajsoftworks.isityou"
+  ],
+  "installUrl": "https://play.google.com/store/apps/details?id=com.ajsoftworks.isityou",
+  "image": "https://ajsoftworks.com/holdon/icon-512.png",
+  "url": "https://ajsoftworks.com/holdon/"
 }
-document.querySelectorAll('.langs button').forEach(b=>b.onclick=()=>setLang(b.dataset.l));
-let l='en';try{l=localStorage.getItem('iiy_lang')||''}catch(e){}
-if(!l){const n=(navigator.language||'en').slice(0,2);l=(n==='he'||n==='iw')?'he':n==='ar'?'ar':'en'}
-setLang(l);
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is HoldOn free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The core protection is free forever. Family Plus is an optional subscription paid by a family member, never by the parent."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it work on iPhone and Android?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. HoldOn is on the App Store and Google Play, and family members can use different phones."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does HoldOn listen to my parent's calls?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. HoldOn never records or listens to calls and never reads messages on its own. It checks a message only when your parent pastes or shares it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if nobody in the family answers?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "HoldOn asks the next family member. If still nobody answers, your parent sees clear steps: don't send money, hang up, and call the person back on a number they already know."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can more than one family member join?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. With Family Plus, brothers, sisters and grandchildren can all join as a second and third line of protection."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it work without internet?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The home screen, emergency numbers and the built-in message checker work offline. Asking the family and sending alerts need an internet connection."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I join my family on HoldOn?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Install HoldOn, choose “My family invited me” and type the 6-character code from the invite."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "AJ Softworks",
+      "item": "https://ajsoftworks.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "HoldOn",
+      "item": "https://ajsoftworks.com/holdon/"
+    }
+  ]
+}
+</script>
+<script>
+(function(){
+var T={"he": {"title": "HoldOn – אפליקציה להגנה על ההורים מעוקצי טלפון וקולות מזויפים", "desc": "עוצרים שיחות עוקץ לפני שההורים שולחים כסף. לחיצה אחת שואלת את בן המשפחה האמיתי \"זה באמת אתה?\", ועוד בודק הודעות עוקץ, \"אני בסדר\" יומי ו-SOS. לאייפון ולאנדרואיד, ב-8 שפות.", "back": "← כל האפליקציות", "h1": "עוצרים שיחות עוקץ לפני שההורים שולחים כסף", "intro": "נוכלים יכולים היום להעתיק קול של אדם אהוב מכמה שניות של וידאו. HoldOn נותנת להורים כפתור אחד גדול ששואל את בן המשפחה האמיתי \"זה באמת אתה?\", והתשובה מגיעה תוך שניות. האפליקציה גם בודקת הודעות עוקץ, עוצרת רגע לפני העברת כסף, וכוללת \"אני בסדר\" יומי ו-SOS. בחינם, לאייפון ולאנדרואיד, ב-8 שפות.", "inv_h": "המשפחה שלך שלחה לך הזמנה?", "inv_p": "מתקינים את HoldOn, בוחרים \"המשפחה שלי הזמינה אותי\" ומקלידים את הקוד מההודעה. זהו, אתם מחוברים.", "why_h": "למה המשפחה צריכה כפתור בדיקת עוקץ", "why_p": "שיחות מ\"קרוב משפחה\" במצוקה, מ\"הבנק\" או מ\"המשטרה\" עובדות באותה שיטה: לחץ, אין זמן לחשוב, ו\"אל תספר לאף אחד\". שיבוט קול ב-AI גורם לקול להישמע אמיתי. התשובה הבטוחה פשוטה: לפני שכסף זז, שואלים את האדם האמיתי. HoldOn הופכת את זה ללחיצה אחת, כך שזה באמת קורה.", "how_h": "איך זה עובד", "how": ["מתקינים את HoldOn, יוצרים משפחה ומקבלים קוד הזמנה קצר.", "ההורה מתקין את HoldOn ומקליד את הקוד. גם אחים, אחיות ונכדים יכולים להצטרף.", "מגיעה שיחה חשודה. ההורה לוחץ \"זה באמת אתה?\", ובן המשפחה האמיתי מקבל התראה ועונה \"כן, זה אני\" או \"לא, זה עוקץ!\".", "אם אף אחד לא עונה בזמן, נשאל בן המשפחה הבא, וההורה רואה בדיוק מה לעשות: לא לשלוח כסף, לנתק ולהתקשר בחזרה למספר שהוא מכיר."], "feat_h": "הכול באפליקציה אחת פשוטה", "feat": ["\"זה באמת אתה?\": בדיקה של כל שיחה או הודעה מול האדם האמיתי תוך שניות", "בודק הודעות עוקץ: מדביקים SMS, וואטסאפ או מייל, או משתפים צילום מסך, ומקבלים תשובה ברורה, עוקץ, זהירות או תקין, גם בהקראה", "מזהה אתרים מזויפים, קישורים מוסתרים ומספרים בתעריף מיוחד, גם בלי אינטרנט", "עומדים להעביר כסף? 10 דקות עצירה, ארבע שאלות כנות והתראה למשפחה", "מילת קוד משפחתית: מילה סודית לבדוק כל מי שטוען שהוא מהמשפחה", "\"אני בסדר\" יומי: לחיצה אחת בבוקר, ואם היא לא מגיעה המשפחה יודעת", "SOS ו\"לא מרגיש טוב\": לחיצה של 2 שניות מתריעה למשפחה עם המיקום", "תרגולי עוקץ: שולחים להורה עוקץ מדומה ובטוח, כדי שהתגובה הנכונה תהפוך להרגל"], "ai_h": "בודק עוקצים חכם שמדבר בשפה של ההורה", "ai_p": "עם Family Plus, בודק ההודעות משתמש ב-AI כדי להסביר במילים פשוטות, בשפה של ההורה, למה ההודעה נראית כמו עוקץ ומה לעשות עכשיו. גם בלי מנוי, הבודק המובנה עובד בטלפון, בלי צורך באינטרנט.", "priv_h": "פרטיות מהיסוד", "priv_p": "HoldOn לא מאזינה לשיחות ולא קוראת הודעות מעצמה. הודעה נבדקת רק כשההורה בוחר לבדוק אותה. המיקום נשלח רק בלחיצה על SOS. אין פרסומות, לא מוכרים מידע, ואפשר למחוק את החשבון והנתונים מתוך האפליקציה בכל רגע.", "cmp_h": "HoldOn מול \"רק תיזהרו\"", "cmp_other": "אזהרות ואפליקציות חסימה", "rows": [["כשנוכל מתקשר", "לחיצה אחת מגיעה לבן המשפחה האמיתי", "ההורה מחליט לבד, תחת לחץ"], ["הודעות וקישורים מזויפים", "תשובה ברורה, עם הסבר והקראה", "קל לפספס"], ["לפני העברת כסף", "עצירה מובנית והתראה למשפחה", "שום דבר לא עוצר העברה בלחץ"], ["\"אני בסדר\" יומי ו-SOS", "כלול", "אפליקציות נפרדות, אם בכלל"], ["שפות", "8 שפות, טקסט גדול", "לרוב רק אנגלית"]], "price_h": "מחיר", "price_p": "HoldOn בחינם: \"זה באמת אתה?\", \"אני בסדר\" יומי, SOS, עצירה לפני העברת כסף ועזרת חירום לא עולים כלום אף פעם. Family Plus מוסיף בדיקות AI של הודעות וצילומי מסך, תרגולי עוקץ, עוד בני משפחה וסיכום שבועי, ב-4.99$ לחודש או 39.99$ לשנה, עם 7 ימי ניסיון חינם. מנוי אחד לכל המשפחה, וההורה אף פעם לא משלם. המחירים עשויים להשתנות לפי מדינה.", "lang_h": "זמינה ב-8 שפות", "lang_p": "עברית, ערבית, אנגלית, רוסית, ספרדית, צרפתית, גרמנית וטורקית. כל בן משפחה משתמש בשפה שלו, עם טקסט גדול ומסכים פשוטים שמתאימים למבוגרים.", "faq_h": "שאלות נפוצות", "faq": [["האם HoldOn בחינם?", "כן. ההגנה הבסיסית בחינם לתמיד. Family Plus הוא מנוי אופציונלי שמשלם בן משפחה, אף פעם לא ההורה."], ["האם זה עובד באייפון ובאנדרואיד?", "כן. HoldOn נמצאת ב-App Store וב-Google Play, ובני המשפחה יכולים להשתמש בטלפונים שונים."], ["האם HoldOn מאזינה לשיחות של ההורה?", "לא. HoldOn אף פעם לא מקליטה או מאזינה לשיחות ולא קוראת הודעות מעצמה. היא בודקת הודעה רק כשההורה מדביק או משתף אותה."], ["מה קורה אם אף אחד במשפחה לא עונה?", "HoldOn שואלת את בן המשפחה הבא. אם עדיין אין תשובה, ההורה רואה צעדים ברורים: לא לשלוח כסף, לנתק ולהתקשר בחזרה למספר שהוא כבר מכיר."], ["האם יותר מבן משפחה אחד יכול להצטרף?", "כן. עם Family Plus אחים, אחיות ונכדים יכולים להצטרף כקו הגנה שני ושלישי."], ["האם זה עובד בלי אינטרנט?", "מסך הבית, מספרי החירום ובודק ההודעות המובנה עובדים בלי אינטרנט. שאלת המשפחה ושליחת התראות דורשות חיבור לאינטרנט."], ["איך מצטרפים למשפחה ב-HoldOn?", "מתקינים את HoldOn, בוחרים \"המשפחה שלי הזמינה אותי\" ומקלידים את הקוד בן 6 התווים מההזמנה."]], "note": "HoldOn עוזרת למשפחות לבדוק שיחות והודעות חשודות ולהישאר בקשר. היא אינה שירות חירום ואינה מחליפה את המשטרה או שירותי החירום. במקרה חירום, התקשרו למספר החירום המקומי.", "alt1": "מסך הבית של ההורה ב-HoldOn עם הכפתור הגדול \"זה באמת אתה?\"", "alt2": "בן משפחה מקבל \"אמא שואלת: זה באמת אתה?\" עם כפתורי כן ולא", "alt3": "בודק הודעות העוקץ של HoldOn מציג \"זה נראה כמו עוקץ\" עם הסברים", "priv": "מדיניות פרטיות", "terms": "תנאי שימוש", "home": "דף הבית", "contact": "צור קשר", "copy": "© 2026 AJ Softworks. כל הזכויות שמורות."}, "ar": {"title": "HoldOn – احمِ والديك من الاحتيال الهاتفي وتقليد الأصوات بالذكاء الاصطناعي", "desc": "أوقف مكالمات الاحتيال قبل أن يرسل والداك المال. لمسة واحدة تسأل فرد العائلة الحقيقي \"هل هذا أنت فعلاً؟\"، مع فاحص رسائل الاحتيال و\"أنا بخير\" يومياً وزر طوارئ. لآيفون وأندرويد، بـ8 لغات.", "back": "← كل التطبيقات", "h1": "أوقف مكالمات الاحتيال قبل أن يرسل والداك المال", "intro": "يستطيع المحتالون اليوم نسخ صوت من تحب من ثوانٍ قليلة من الفيديو. يمنح HoldOn والديك زراً واحداً كبيراً يسأل فرد العائلة الحقيقي \"هل هذا أنت فعلاً؟\"، ويصل الجواب خلال ثوانٍ. ويفحص أيضاً رسائل الاحتيال، ويضيف وقفة قبل إرسال المال، ويتضمن \"أنا بخير\" يومياً وزر طوارئ. مجاني، لآيفون وأندرويد، بـ8 لغات.", "inv_h": "هل أرسلت لك عائلتك دعوة؟", "inv_p": "ثبّت HoldOn، واختر \"عائلتي دعتني\" واكتب الرمز من الرسالة. هذا كل شيء، أنتم متصلون.", "why_h": "لماذا تحتاج عائلتك زراً للتحقق من الاحتيال", "why_p": "مكالمات \"القريب في ورطة\" و\"البنك\" و\"الشرطة\" تعمل بالطريقة نفسها: ذعر، لا وقت للتفكير، و\"لا تخبر أحداً\". وتقليد الأصوات بالذكاء الاصطناعي يجعل الصوت يبدو حقيقياً. الجواب الآمن بسيط: قبل أن يتحرك أي مال، اسأل الشخص الحقيقي. يحوّل HoldOn ذلك إلى لمسة واحدة، فيحدث فعلاً.", "how_h": "كيف يعمل", "how": ["تثبّت HoldOn وتنشئ عائلتك وتحصل على رمز دعوة قصير.", "يثبّت والدك HoldOn ويكتب الرمز. ويمكن للإخوة والأخوات والأحفاد الانضمام أيضاً.", "تصل مكالمة مشبوهة. يضغط والدك \"هل هذا أنت فعلاً؟\"، فيتلقى فرد العائلة الحقيقي إشعاراً ويجيب \"نعم، هذا أنا\" أو \"لا، إنه احتيال!\".", "إذا لم يجب أحد في الوقت المناسب، يُسأل فرد العائلة التالي، ويرى والدك ما عليه فعله بالضبط: لا يرسل المال، ينهي المكالمة ويتصل مجدداً برقم يعرفه."], "feat_h": "كل شيء في تطبيق واحد بسيط", "feat": ["\"هل هذا أنت فعلاً؟\": تحقق من أي مكالمة أو رسالة مع الشخص الحقيقي خلال ثوانٍ", "فاحص رسائل الاحتيال: الصق رسالة SMS أو واتساب أو بريداً إلكترونياً أو شارك لقطة شاشة، واحصل على جواب واضح: احتيال أو حذر أو سليم، مع القراءة بصوت عالٍ", "يكشف المواقع المزيفة والروابط المخفية والأرقام ذات التعرفة المرتفعة، حتى بدون إنترنت", "على وشك إرسال المال؟ وقفة 10 دقائق وأربعة أسئلة صادقة وتنبيه للعائلة", "كلمة سر عائلية: كلمة سرية لاختبار أي شخص يدّعي أنه من العائلة", "\"أنا بخير\" يومياً: لمسة واحدة كل صباح، وإن لم تصل تعرف العائلة", "طوارئ و\"لا أشعر بخير\": اضغط ثانيتين لتنبيه العائلة مع موقعك", "احتيال تدريبي: أرسل لوالدك رسالة احتيال وهمية وآمنة حتى تصبح الاستجابة الصحيحة عادة"], "ai_h": "فاحص احتيال ذكي يتحدث بلغة والديك", "ai_p": "مع Family Plus يستخدم فاحص الرسائل الذكاء الاصطناعي ليشرح بكلمات بسيطة، وبلغة والدك، لماذا تبدو الرسالة احتيالاً وما الذي يجب فعله. وحتى بدون اشتراك، يعمل الفاحص المدمج على الهاتف دون حاجة إلى الإنترنت.", "priv_h": "الخصوصية أولاً", "priv_p": "لا يستمع HoldOn إلى المكالمات ولا يقرأ الرسائل من تلقاء نفسه. تُفحص الرسالة فقط عندما يختار والدك فحصها. ويُرسل الموقع فقط عند الضغط على زر الطوارئ. لا إعلانات، ولا بيع للبيانات، ويمكنك حذف حسابك وبياناتك من التطبيق في أي وقت.", "cmp_h": "HoldOn مقابل الاكتفاء بقول \"انتبهوا\"", "cmp_other": "التحذيرات وتطبيقات حظر المكالمات", "rows": [["عندما يتصل محتال", "لمسة واحدة تصل إلى فرد العائلة الحقيقي", "والدك يقرر وحده تحت الضغط"], ["الرسائل والروابط المزيفة", "جواب واضح مع الشرح والقراءة بصوت عالٍ", "يسهل أن تفوت"], ["قبل إرسال المال", "وقفة مدمجة وتنبيه للعائلة", "لا شيء يبطئ التحويل المستعجل"], ["\"أنا بخير\" يومياً والطوارئ", "مشمول", "تطبيقات منفصلة، إن وُجدت"], ["اللغات", "8 لغات وخط كبير", "غالباً الإنجليزية فقط"]], "price_h": "السعر", "price_p": "HoldOn مجاني: \"هل هذا أنت فعلاً؟\" و\"أنا بخير\" يومياً والطوارئ والوقفة قبل إرسال المال والمساعدة الطارئة لا تكلف شيئاً أبداً. يضيف Family Plus فحص الرسائل ولقطات الشاشة بالذكاء الاصطناعي، والاحتيال التدريبي، والمزيد من أفراد العائلة، وملخصاً أسبوعياً مقابل 4.99$ شهرياً أو 39.99$ سنوياً، مع تجربة مجانية لمدة 7 أيام. اشتراك واحد يغطي العائلة كلها، والوالد لا يدفع أبداً. قد تختلف الأسعار حسب البلد.", "lang_h": "متوفر بـ8 لغات", "lang_p": "العربية والعبرية والإنجليزية والروسية والإسبانية والفرنسية والألمانية والتركية. كل فرد في العائلة يستخدم لغته، مع خط كبير وشاشات بسيطة مصممة لكبار السن.", "faq_h": "أسئلة شائعة", "faq": [["هل HoldOn مجاني؟", "نعم. الحماية الأساسية مجانية دائماً. Family Plus اشتراك اختياري يدفعه أحد أفراد العائلة، وليس الوالد أبداً."], ["هل يعمل على آيفون وأندرويد؟", "نعم. HoldOn متوفر على App Store وGoogle Play، ويمكن لأفراد العائلة استخدام هواتف مختلفة."], ["هل يستمع HoldOn إلى مكالمات والدي؟", "لا. لا يسجل HoldOn المكالمات ولا يستمع إليها أبداً، ولا يقرأ الرسائل من تلقاء نفسه. يفحص الرسالة فقط عندما يلصقها والدك أو يشاركها."], ["ماذا لو لم يجب أحد من العائلة؟", "يسأل HoldOn فرد العائلة التالي. وإذا لم يجب أحد، يرى والدك خطوات واضحة: لا يرسل المال، ينهي المكالمة، ويتصل بالشخص على رقم يعرفه مسبقاً."], ["هل يمكن لأكثر من فرد في العائلة الانضمام؟", "نعم. مع Family Plus يمكن للإخوة والأخوات والأحفاد الانضمام كخط حماية ثانٍ وثالث."], ["هل يعمل بدون إنترنت؟", "الشاشة الرئيسية وأرقام الطوارئ وفاحص الرسائل المدمج تعمل بدون إنترنت. أما سؤال العائلة وإرسال التنبيهات فيحتاجان إلى اتصال بالإنترنت."], ["كيف أنضم إلى عائلتي في HoldOn؟", "ثبّت HoldOn، واختر \"عائلتي دعتني\" واكتب الرمز المكوّن من 6 خانات من الدعوة."]], "note": "يساعد HoldOn العائلات على التحقق من المكالمات والرسائل المشبوهة والبقاء على تواصل. وهو ليس خدمة طوارئ ولا يغني عن الشرطة أو خدمات الطوارئ. في حالة الطوارئ، اتصل برقم الطوارئ المحلي.", "alt1": "الشاشة الرئيسية للوالد في HoldOn مع الزر الكبير \"هل هذا أنت فعلاً؟\"", "alt2": "فرد من العائلة يتلقى \"ماما تسأل: هل هذا أنت فعلاً؟\" مع زري نعم ولا", "alt3": "فاحص رسائل الاحتيال في HoldOn يعرض \"يبدو هذا احتيالاً\" مع الأسباب", "priv": "سياسة الخصوصية", "terms": "شروط الاستخدام", "home": "الرئيسية", "contact": "اتصل بنا", "copy": "© 2026 AJ Softworks. جميع الحقوق محفوظة."}, "ru": {"title": "HoldOn – защита родителей от телефонных мошенников и подделки голоса", "desc": "Остановите мошеннический звонок до того, как родители отправят деньги. Одно нажатие спрашивает настоящего родственника: «Это правда ты?». А ещё проверка сообщений, ежедневное «Я в порядке» и SOS. iPhone и Android, 8 языков.", "back": "← Все приложения", "h1": "Остановите мошенников до того, как родители отправят деньги", "intro": "Мошенники уже умеют копировать голос близкого человека по нескольким секундам видео. HoldOn даёт родителям одну большую кнопку, которая спрашивает настоящего родственника: «Это правда ты?», и ответ приходит за секунды. Приложение также проверяет мошеннические сообщения, добавляет паузу перед переводом денег и включает ежедневное «Я в порядке» и SOS. Бесплатно, для iPhone и Android, на 8 языках.", "inv_h": "Семья прислала вам приглашение?", "inv_p": "Установите HoldOn, выберите «Меня пригласила семья» и введите код из сообщения. Вот и всё, вы на связи.", "why_h": "Зачем семье кнопка проверки на мошенничество", "why_p": "Звонки «родственника в беде», «из банка» или «из полиции» устроены одинаково: паника, нет времени подумать и «никому не говори». Подделка голоса с помощью ИИ делает голос настоящим. Самый надёжный ответ прост: прежде чем переводить деньги, спросите настоящего человека. HoldOn превращает это в одно нажатие, поэтому так и происходит.", "how_h": "Как это работает", "how": ["Вы устанавливаете HoldOn, создаёте семью и получаете короткий код приглашения.", "Родитель устанавливает HoldOn и вводит код. Братья, сёстры и внуки тоже могут присоединиться.", "Поступает подозрительный звонок. Родитель нажимает «Это правда ты?», настоящий родственник получает уведомление и отвечает «Да, это я» или «Нет, это мошенники!».", "Если никто не ответил вовремя, спрашивают следующего, а родитель видит, что делать: не переводить деньги, положить трубку и перезвонить по знакомому номеру."], "feat_h": "Всё в одном простом приложении", "feat": ["«Это правда ты?»: проверьте любой звонок или сообщение у настоящего человека за секунды", "Проверка сообщений: вставьте SMS, сообщение WhatsApp или письмо либо поделитесь скриншотом и получите ясный ответ — мошенничество, осторожно или всё в порядке — с озвучкой", "Находит поддельные сайты, скрытые ссылки и платные номера, даже без интернета", "Собираетесь перевести деньги? Пауза 10 минут, четыре честных вопроса и уведомление семье", "Семейное кодовое слово: секретное слово, чтобы проверить любого, кто называет себя родственником", "Ежедневное «Я в порядке»: одно нажатие утром, а если его нет — семья узнает", "SOS и «Мне плохо»: удерживайте 2 секунды, и семья получит сигнал с местоположением", "Учебные мошенничества: отправьте родителю безопасную «мошенническую» проверку, чтобы правильная реакция стала привычкой"], "ai_h": "ИИ-проверка на языке ваших родителей", "ai_p": "С Family Plus проверка сообщений использует ИИ, чтобы простыми словами и на языке родителя объяснить, почему сообщение похоже на мошенничество и что делать дальше. И без подписки встроенная проверка работает прямо на телефоне, без интернета.", "priv_h": "Конфиденциальность прежде всего", "priv_p": "HoldOn никогда не слушает звонки и не читает сообщения сам. Сообщение проверяется только тогда, когда родитель сам решит его проверить. Местоположение передаётся только при нажатии SOS. Без рекламы и продажи данных, а удалить аккаунт и данные можно в приложении в любой момент.", "cmp_h": "HoldOn или просто «будьте осторожны»", "cmp_other": "Предупреждения и блокировщики звонков", "rows": [["Когда звонит мошенник", "Одно нажатие — и на связи настоящий родственник", "Родитель решает один, под давлением"], ["Поддельные сообщения и ссылки", "Ясный ответ с объяснением и озвучкой", "Легко пропустить"], ["Перед переводом денег", "Встроенная пауза и уведомление семье", "Ничто не замедляет спешный перевод"], ["Ежедневная отметка и SOS", "Есть", "Отдельные приложения, если есть"], ["Языки", "8 языков, крупный шрифт", "Часто только английский"]], "price_h": "Стоимость", "price_p": "HoldOn бесплатен: «Это правда ты?», ежедневное «Я в порядке», SOS, пауза перед переводом и экстренная помощь не стоят ничего. Family Plus добавляет ИИ-проверку сообщений и скриншотов, учебные мошенничества, больше членов семьи и еженедельный отчёт за $4.99 в месяц или $39.99 в год, с 7 днями бесплатно. Одна подписка на всю семью, а родитель никогда не платит. Цены могут отличаться в разных странах.", "lang_h": "Доступно на 8 языках", "lang_p": "Русский, иврит, арабский, английский, испанский, французский, немецкий и турецкий. Каждый член семьи пользуется своим языком, с крупным шрифтом и простыми экранами для пожилых.", "faq_h": "Частые вопросы", "faq": [["HoldOn бесплатный?", "Да. Основная защита бесплатна навсегда. Family Plus — необязательная подписка, которую оплачивает член семьи, а не родитель."], ["Работает на iPhone и Android?", "Да. HoldOn есть в App Store и Google Play, и у членов семьи могут быть разные телефоны."], ["HoldOn прослушивает звонки родителя?", "Нет. HoldOn никогда не записывает и не слушает звонки и не читает сообщения сам. Сообщение проверяется, только когда родитель вставляет его или делится им."], ["Что если никто в семье не ответит?", "HoldOn спросит следующего. Если ответа всё нет, родитель увидит понятные шаги: не переводить деньги, положить трубку и перезвонить по уже известному номеру."], ["Может ли присоединиться больше одного родственника?", "Да. С Family Plus братья, сёстры и внуки могут присоединиться как вторая и третья линия защиты."], ["Работает ли без интернета?", "Главный экран, экстренные номера и встроенная проверка сообщений работают без интернета. Для вопроса семье и отправки сигналов нужен интернет."], ["Как присоединиться к семье в HoldOn?", "Установите HoldOn, выберите «Меня пригласила семья» и введите 6-значный код из приглашения."]], "note": "HoldOn помогает семьям проверять подозрительные звонки и сообщения и оставаться на связи. Это не экстренная служба, и приложение не заменяет полицию или службы спасения. В экстренной ситуации звоните на местный номер экстренной помощи.", "alt1": "Главный экран родителя в HoldOn с большой кнопкой «Это правда ты?»", "alt2": "Родственник получает «Мама спрашивает: это правда ты?» с кнопками Да и Нет", "alt3": "Проверка сообщений HoldOn показывает «Похоже на мошенничество» с причинами", "priv": "Политика конфиденциальности", "terms": "Условия использования", "home": "Главная", "contact": "Контакты", "copy": "© 2026 AJ Softworks. Все права защищены."}, "es": {"title": "HoldOn – Protege a tus padres de estafas telefónicas y voces falsas con IA", "desc": "Detén las llamadas de estafa antes de que tus padres envíen dinero. Un toque pregunta al familiar real «¿De verdad eres tú?», además de un detector de mensajes de estafa, un «Estoy bien» diario y SOS. iPhone y Android, 8 idiomas.", "back": "← Todas las apps", "h1": "Detén las estafas antes de que tus padres envíen dinero", "intro": "Los estafadores ya pueden copiar la voz de un ser querido con unos segundos de vídeo. HoldOn da a tus padres un gran botón que pregunta al familiar real «¿De verdad eres tú?», y la respuesta llega en segundos. También revisa mensajes de estafa, añade una pausa antes de enviar dinero e incluye un «Estoy bien» diario y SOS. Gratis, para iPhone y Android, en 8 idiomas.", "inv_h": "¿Tu familia te ha enviado una invitación?", "inv_p": "Instala HoldOn, elige «Mi familia me invitó» y escribe el código del mensaje. Listo, ya estáis conectados.", "why_h": "Por qué tu familia necesita un botón contra estafas", "why_p": "Las llamadas del «familiar en apuros», del «banco» o de la «policía» funcionan igual: pánico, sin tiempo para pensar y «no se lo digas a nadie». La clonación de voz con IA hace que la voz suene real. La respuesta más segura es sencilla: antes de mover dinero, pregunta a la persona real. HoldOn lo convierte en un toque, así que de verdad ocurre.", "how_h": "Cómo funciona", "how": ["Instalas HoldOn, creas tu familia y recibes un código de invitación corto.", "Tu padre o madre instala HoldOn y escribe el código. Hermanos, hermanas y nietos también pueden unirse.", "Llega una llamada sospechosa. Tu padre o madre pulsa «¿De verdad eres tú?» y el familiar real recibe un aviso y responde «Sí, soy yo» o «¡No, es una estafa!».", "Si nadie responde a tiempo, se pregunta al siguiente familiar y tu padre o madre ve qué hacer: no enviar dinero, colgar y devolver la llamada a un número que conoce."], "feat_h": "Todo en una app sencilla", "feat": ["«¿De verdad eres tú?»: comprueba cualquier llamada o mensaje con la persona real en segundos", "Detector de mensajes: pega un SMS, WhatsApp o correo, o comparte una captura, y recibe una respuesta clara: Estafa, Cuidado o Correcto, leída en voz alta", "Detecta webs falsas, enlaces ocultos y números de tarificación especial, incluso sin internet", "¿Vas a enviar dinero? Una pausa de 10 minutos, cuatro preguntas sinceras y un aviso a la familia", "Palabra clave familiar: una palabra secreta para comprobar a quien diga ser de la familia", "«Estoy bien» diario: un toque cada mañana, y la familia lo sabe si no llega", "SOS y «No me encuentro bien»: mantén pulsado 2 segundos para avisar a la familia con tu ubicación", "Estafas de práctica: envía a tus padres una estafa falsa y segura para que la reacción correcta se vuelva un hábito"], "ai_h": "Un detector de estafas con IA en el idioma de tus padres", "ai_p": "Con Family Plus, el detector de mensajes usa IA para explicar con palabras sencillas, en el idioma de tus padres, por qué un mensaje parece una estafa y qué hacer. Sin suscripción, el detector integrado sigue funcionando en el teléfono, sin internet.", "priv_h": "Privacidad desde el diseño", "priv_p": "HoldOn nunca escucha llamadas ni lee mensajes por su cuenta. Un mensaje solo se revisa cuando tu padre o madre decide revisarlo. La ubicación solo se comparte al pulsar SOS. Sin anuncios, sin vender datos, y puedes borrar tu cuenta y tus datos desde la app cuando quieras.", "cmp_h": "HoldOn frente a decirles «tened cuidado»", "cmp_other": "Avisos y bloqueadores de llamadas", "rows": [["Cuando llama un estafador", "Un toque llega al familiar real", "Tu padre o madre decide solo, bajo presión"], ["Mensajes y enlaces falsos", "Una respuesta clara, explicada y leída en voz alta", "Fácil de pasar por alto"], ["Antes de enviar dinero", "Una pausa integrada y un aviso a la familia", "Nada frena una transferencia con prisas"], ["Aviso diario y SOS", "Incluido", "Apps separadas, si las hay"], ["Idiomas", "8 idiomas, letra grande", "A menudo solo inglés"]], "price_h": "Precio", "price_p": "HoldOn es gratis: «¿De verdad eres tú?», el «Estoy bien» diario, SOS, la pausa antes de enviar dinero y la ayuda de emergencia nunca cuestan nada. Family Plus añade revisión con IA de mensajes y capturas, estafas de práctica, más familiares y un resumen semanal por 4,99 $ al mes o 39,99 $ al año, con 7 días gratis. Una suscripción cubre a toda la familia y los padres nunca pagan. Los precios pueden variar según el país.", "lang_h": "Disponible en 8 idiomas", "lang_p": "Español, inglés, hebreo, árabe, ruso, francés, alemán y turco. Cada familiar usa su propio idioma, con letra grande y pantallas sencillas pensadas para mayores.", "faq_h": "Preguntas frecuentes", "faq": [["¿HoldOn es gratis?", "Sí. La protección básica es gratis para siempre. Family Plus es una suscripción opcional que paga un familiar, nunca los padres."], ["¿Funciona en iPhone y Android?", "Sí. HoldOn está en App Store y Google Play, y cada familiar puede usar un teléfono distinto."], ["¿HoldOn escucha las llamadas de mis padres?", "No. HoldOn nunca graba ni escucha llamadas y nunca lee mensajes por su cuenta. Solo revisa un mensaje cuando tu padre o madre lo pega o lo comparte."], ["¿Qué pasa si nadie de la familia responde?", "HoldOn pregunta al siguiente familiar. Si aun así nadie responde, tu padre o madre ve pasos claros: no enviar dinero, colgar y llamar a la persona a un número que ya conoce."], ["¿Puede unirse más de un familiar?", "Sí. Con Family Plus, hermanos, hermanas y nietos pueden unirse como segunda y tercera línea de protección."], ["¿Funciona sin internet?", "La pantalla principal, los números de emergencia y el detector de mensajes integrado funcionan sin internet. Preguntar a la familia y enviar avisos requiere conexión."], ["¿Cómo me uno a mi familia en HoldOn?", "Instala HoldOn, elige «Mi familia me invitó» y escribe el código de 6 caracteres de la invitación."]], "note": "HoldOn ayuda a las familias a comprobar llamadas y mensajes sospechosos y a seguir en contacto. No es un servicio de emergencias y no sustituye a la policía ni a los servicios de emergencia. En una emergencia, llama al número de emergencias local.", "alt1": "Pantalla principal de los padres en HoldOn con el gran botón «¿De verdad eres tú?»", "alt2": "Un familiar recibe «Mamá pregunta: ¿de verdad eres tú?» con botones Sí y No", "alt3": "El detector de mensajes de HoldOn muestra «Esto parece una estafa» con los motivos", "priv": "Política de privacidad", "terms": "Términos de uso", "home": "Inicio", "contact": "Contacto", "copy": "© 2026 AJ Softworks. Todos los derechos reservados."}, "fr": {"title": "HoldOn – Protégez vos parents des arnaques téléphoniques et des fausses voix IA", "desc": "Stoppez les appels frauduleux avant que vos parents n'envoient de l'argent. Un geste demande au vrai proche « C'est vraiment toi ? », avec un détecteur de messages frauduleux, un « Je vais bien » quotidien et un SOS. iPhone et Android, 8 langues.", "back": "← Toutes les apps", "h1": "Stoppez les arnaques avant que vos parents n'envoient de l'argent", "intro": "Les escrocs savent désormais copier la voix d'un proche à partir de quelques secondes de vidéo. HoldOn donne à vos parents un grand bouton qui demande au vrai proche « C'est vraiment toi ? », et la réponse arrive en quelques secondes. L'app vérifie aussi les messages frauduleux, ajoute une pause avant d'envoyer de l'argent et inclut un « Je vais bien » quotidien et un SOS. Gratuit, pour iPhone et Android, en 8 langues.", "inv_h": "Votre famille vous a envoyé une invitation ?", "inv_p": "Installez HoldOn, choisissez « Ma famille m'a invité » et saisissez le code du message. C'est tout, vous êtes connectés.", "why_h": "Pourquoi votre famille a besoin d'un bouton anti-arnaque", "why_p": "Les appels du « proche en difficulté », de la « banque » ou de la « police » fonctionnent tous pareil : panique, pas le temps de réfléchir et « n'en parle à personne ». Le clonage de voix par IA rend la voix crédible. La réponse la plus sûre est simple : avant que l'argent ne parte, demandez à la vraie personne. HoldOn en fait un seul geste, pour que cela se fasse vraiment.", "how_h": "Comment ça marche", "how": ["Vous installez HoldOn, créez votre famille et recevez un court code d'invitation.", "Votre parent installe HoldOn et saisit le code. Frères, sœurs et petits-enfants peuvent aussi rejoindre.", "Un appel suspect arrive. Votre parent appuie sur « C'est vraiment toi ? », le vrai proche reçoit une notification et répond « Oui, c'est moi » ou « Non, c'est une arnaque ! ».", "Si personne ne répond à temps, le proche suivant est sollicité, et votre parent sait quoi faire : ne pas envoyer d'argent, raccrocher et rappeler sur un numéro connu."], "feat_h": "Tout dans une app simple", "feat": ["« C'est vraiment toi ? » : vérifiez tout appel ou message auprès de la vraie personne en quelques secondes", "Détecteur de messages : collez un SMS, un WhatsApp ou un e-mail, ou partagez une capture, et obtenez une réponse claire, Arnaque, Prudence ou OK, lue à voix haute", "Repère les faux sites, les liens cachés et les numéros surtaxés, même sans internet", "Sur le point d'envoyer de l'argent ? Une pause de 10 minutes, quatre questions honnêtes et une alerte à la famille", "Mot de passe familial : un mot secret pour tester toute personne qui se dit de la famille", "« Je vais bien » quotidien : un geste chaque matin, et la famille est prévenue s'il ne vient pas", "SOS et « Je ne me sens pas bien » : appuyez 2 secondes pour alerter la famille avec votre position", "Arnaques d'entraînement : envoyez à votre parent une fausse arnaque sans danger pour que le bon réflexe devienne une habitude"], "ai_h": "Un détecteur d'arnaques IA dans la langue de vos parents", "ai_p": "Avec Family Plus, le détecteur de messages utilise l'IA pour expliquer simplement, dans la langue de votre parent, pourquoi un message ressemble à une arnaque et quoi faire. Sans abonnement, le détecteur intégré fonctionne quand même sur le téléphone, sans internet.", "priv_h": "La confidentialité avant tout", "priv_p": "HoldOn n'écoute jamais les appels et ne lit jamais les messages de lui-même. Un message n'est vérifié que lorsque votre parent choisit de le vérifier. La position n'est partagée qu'en cas de SOS. Pas de publicité, pas de revente de données, et vous pouvez supprimer votre compte et vos données depuis l'app à tout moment.", "cmp_h": "HoldOn ou simplement « faites attention »", "cmp_other": "Mises en garde et bloqueurs d'appels", "rows": [["Quand un escroc appelle", "Un geste joint le vrai proche", "Votre parent décide seul, sous pression"], ["Faux messages et liens", "Une réponse claire, expliquée et lue à voix haute", "Facile à manquer"], ["Avant d'envoyer de l'argent", "Une pause intégrée et une alerte à la famille", "Rien ne freine un virement précipité"], ["Signe de vie quotidien et SOS", "Inclus", "Des apps séparées, s'il y en a"], ["Langues", "8 langues, grands caractères", "Souvent l'anglais seulement"]], "price_h": "Tarifs", "price_p": "HoldOn est gratuit : « C'est vraiment toi ? », le « Je vais bien » quotidien, le SOS, la pause avant un envoi d'argent et l'aide d'urgence ne coûtent jamais rien. Family Plus ajoute la vérification IA des messages et des captures, les arnaques d'entraînement, plus de proches et un résumé hebdomadaire pour 4,99 $ par mois ou 39,99 $ par an, avec 7 jours d'essai gratuit. Un abonnement couvre toute la famille, et le parent ne paie jamais. Les prix peuvent varier selon le pays.", "lang_h": "Disponible en 8 langues", "lang_p": "Français, anglais, hébreu, arabe, russe, espagnol, allemand et turc. Chaque membre de la famille utilise sa propre langue, avec de grands caractères et des écrans simples pensés pour les seniors.", "faq_h": "Questions fréquentes", "faq": [["HoldOn est-il gratuit ?", "Oui. La protection de base est gratuite pour toujours. Family Plus est un abonnement facultatif payé par un proche, jamais par le parent."], ["Fonctionne-t-il sur iPhone et Android ?", "Oui. HoldOn est sur l'App Store et Google Play, et chaque membre de la famille peut avoir un téléphone différent."], ["HoldOn écoute-t-il les appels de mon parent ?", "Non. HoldOn n'enregistre ni n'écoute jamais les appels et ne lit jamais les messages de lui-même. Il ne vérifie un message que lorsque votre parent le colle ou le partage."], ["Et si personne dans la famille ne répond ?", "HoldOn sollicite le proche suivant. Si personne ne répond, votre parent voit des étapes claires : ne pas envoyer d'argent, raccrocher et rappeler la personne sur un numéro déjà connu."], ["Plusieurs proches peuvent-ils rejoindre ?", "Oui. Avec Family Plus, frères, sœurs et petits-enfants peuvent rejoindre comme deuxième et troisième ligne de protection."], ["Fonctionne-t-il sans internet ?", "L'écran d'accueil, les numéros d'urgence et le détecteur de messages intégré fonctionnent hors ligne. Solliciter la famille et envoyer des alertes nécessitent internet."], ["Comment rejoindre ma famille sur HoldOn ?", "Installez HoldOn, choisissez « Ma famille m'a invité » et saisissez le code à 6 caractères de l'invitation."]], "note": "HoldOn aide les familles à vérifier les appels et messages suspects et à rester en contact. Ce n'est pas un service d'urgence et il ne remplace ni la police ni les services d'urgence. En cas d'urgence, appelez le numéro d'urgence local.", "alt1": "Écran d'accueil du parent dans HoldOn avec le grand bouton « C'est vraiment toi ? »", "alt2": "Un proche reçoit « Maman demande : c'est vraiment toi ? » avec les boutons Oui et Non", "alt3": "Le détecteur de messages HoldOn affiche « Cela ressemble à une arnaque » avec les raisons", "priv": "Politique de confidentialité", "terms": "Conditions d'utilisation", "home": "Accueil", "contact": "Contact", "copy": "© 2026 AJ Softworks. Tous droits réservés."}, "de": {"title": "HoldOn – Schützen Sie Ihre Eltern vor Telefonbetrug und KI-Stimmen", "desc": "Stoppen Sie Betrugsanrufe, bevor Ihre Eltern Geld überweisen. Ein Tipp fragt das echte Familienmitglied „Bist du es wirklich?“, dazu Nachrichtenprüfung, tägliches „Mir geht's gut“ und SOS. iPhone & Android, 8 Sprachen.", "back": "← Alle Apps", "h1": "Betrug stoppen, bevor Ihre Eltern Geld überweisen", "intro": "Betrüger können die Stimme eines geliebten Menschen heute aus wenigen Sekunden Video kopieren. HoldOn gibt Ihren Eltern einen großen Knopf, der das echte Familienmitglied fragt: „Bist du es wirklich?“, und die Antwort kommt in Sekunden. Die App prüft außerdem Betrugsnachrichten, legt vor Überweisungen eine Pause ein und bietet ein tägliches „Mir geht's gut“ und SOS. Kostenlos, für iPhone und Android, in 8 Sprachen.", "inv_h": "Hat Ihre Familie Ihnen eine Einladung geschickt?", "inv_p": "Installieren Sie HoldOn, wählen Sie „Meine Familie hat mich eingeladen“ und geben Sie den Code aus der Nachricht ein. Fertig, Sie sind verbunden.", "why_h": "Warum Ihre Familie einen Betrugs-Check-Knopf braucht", "why_p": "Enkeltrick, Schockanruf oder falsche Bank: Alle funktionieren gleich – Panik, keine Zeit zum Nachdenken und „sag es niemandem“. KI-Stimmklone lassen die Stimme echt klingen. Die sicherste Antwort ist einfach: Bevor Geld fließt, fragen Sie die echte Person. HoldOn macht daraus einen einzigen Tipp, damit es auch wirklich passiert.", "how_h": "So funktioniert es", "how": ["Sie installieren HoldOn, legen Ihre Familie an und erhalten einen kurzen Einladungscode.", "Ihr Elternteil installiert HoldOn und gibt den Code ein. Geschwister und Enkel können auch beitreten.", "Ein verdächtiger Anruf kommt. Ihr Elternteil tippt „Bist du es wirklich?“, das echte Familienmitglied erhält eine Benachrichtigung und antwortet „Ja, ich bin's“ oder „Nein, das ist Betrug!“.", "Antwortet niemand rechtzeitig, wird das nächste Familienmitglied gefragt, und Ihr Elternteil weiß genau, was zu tun ist: kein Geld senden, auflegen und unter einer bekannten Nummer zurückrufen."], "feat_h": "Alles in einer einfachen App", "feat": ["„Bist du es wirklich?“: jeden Anruf oder jede Nachricht in Sekunden bei der echten Person prüfen", "Nachrichten-Check: SMS, WhatsApp oder E-Mail einfügen oder einen Screenshot teilen und eine klare Antwort erhalten – Betrug, Vorsicht oder OK –, auch vorgelesen", "Erkennt gefälschte Webseiten, versteckte Links und teure Sondernummern, auch ohne Internet", "Geld überweisen? 10 Minuten Pause, vier ehrliche Fragen und eine Nachricht an die Familie", "Familien-Codewort: ein geheimes Wort, um jeden zu prüfen, der sich als Familie ausgibt", "Tägliches „Mir geht's gut“: ein Tipp jeden Morgen, und die Familie erfährt es, wenn er ausbleibt", "SOS und „Mir geht es nicht gut“: 2 Sekunden halten, um die Familie mit Standort zu alarmieren", "Übungs-Betrug: Schicken Sie Ihren Eltern einen harmlosen Test-Betrug, damit die richtige Reaktion zur Gewohnheit wird"], "ai_h": "Ein KI-Betrugs-Check in der Sprache Ihrer Eltern", "ai_p": "Mit Family Plus erklärt der Nachrichten-Check per KI in einfachen Worten und in der Sprache Ihres Elternteils, warum eine Nachricht nach Betrug aussieht und was zu tun ist. Auch ohne Abo funktioniert der eingebaute Check direkt auf dem Handy, ohne Internet.", "priv_h": "Datenschutz von Anfang an", "priv_p": "HoldOn hört niemals Anrufe mit und liest keine Nachrichten von selbst. Eine Nachricht wird nur geprüft, wenn Ihr Elternteil das möchte. Der Standort wird nur bei SOS geteilt. Keine Werbung, kein Datenverkauf, und Sie können Konto und Daten jederzeit in der App löschen.", "cmp_h": "HoldOn oder nur „Seid vorsichtig“", "cmp_other": "Warnungen und Anrufblocker", "rows": [["Wenn ein Betrüger anruft", "Ein Tipp erreicht das echte Familienmitglied", "Ihr Elternteil entscheidet allein, unter Druck"], ["Gefälschte Nachrichten und Links", "Eine klare Antwort, erklärt und vorgelesen", "Leicht zu übersehen"], ["Vor einer Überweisung", "Eingebaute Pause und Nachricht an die Familie", "Nichts bremst eine überstürzte Überweisung"], ["Tägliches Lebenszeichen und SOS", "Inklusive", "Separate Apps, wenn überhaupt"], ["Sprachen", "8 Sprachen, große Schrift", "Oft nur Englisch"]], "price_h": "Preise", "price_p": "HoldOn ist kostenlos: „Bist du es wirklich?“, das tägliche „Mir geht's gut“, SOS, die Pause vor Überweisungen und Notfallhilfe kosten nie etwas. Family Plus bietet KI-Prüfung von Nachrichten und Screenshots, Übungs-Betrug, mehr Familienmitglieder und eine Wochenübersicht für 4,99 $ im Monat oder 39,99 $ im Jahr, mit 7 Tagen gratis. Ein Abo für die ganze Familie, und die Eltern zahlen nie. Preise können je nach Land abweichen.", "lang_h": "In 8 Sprachen verfügbar", "lang_p": "Deutsch, Englisch, Hebräisch, Arabisch, Russisch, Spanisch, Französisch und Türkisch. Jedes Familienmitglied nutzt seine eigene Sprache, mit großer Schrift und einfachen Bildschirmen für ältere Menschen.", "faq_h": "Häufige Fragen", "faq": [["Ist HoldOn kostenlos?", "Ja. Der Grundschutz ist für immer kostenlos. Family Plus ist ein optionales Abo, das ein Familienmitglied bezahlt, nie die Eltern."], ["Funktioniert es auf iPhone und Android?", "Ja. HoldOn gibt es im App Store und bei Google Play, und Familienmitglieder können verschiedene Handys nutzen."], ["Hört HoldOn die Anrufe meiner Eltern mit?", "Nein. HoldOn nimmt nie Anrufe auf, hört nie mit und liest keine Nachrichten von selbst. Eine Nachricht wird nur geprüft, wenn Ihr Elternteil sie einfügt oder teilt."], ["Was, wenn niemand aus der Familie antwortet?", "HoldOn fragt das nächste Familienmitglied. Antwortet immer noch niemand, sieht Ihr Elternteil klare Schritte: kein Geld senden, auflegen und die Person unter einer bekannten Nummer zurückrufen."], ["Können mehrere Familienmitglieder beitreten?", "Ja. Mit Family Plus können Geschwister und Enkel als zweite und dritte Schutzlinie beitreten."], ["Funktioniert es ohne Internet?", "Startbildschirm, Notrufnummern und der eingebaute Nachrichten-Check funktionieren offline. Für die Familienfrage und Benachrichtigungen braucht es Internet."], ["Wie trete ich meiner Familie in HoldOn bei?", "Installieren Sie HoldOn, wählen Sie „Meine Familie hat mich eingeladen“ und geben Sie den 6-stelligen Code aus der Einladung ein."]], "note": "HoldOn hilft Familien, verdächtige Anrufe und Nachrichten zu prüfen und in Kontakt zu bleiben. Es ist kein Notdienst und ersetzt weder Polizei noch Rettungsdienste. Rufen Sie im Notfall die örtliche Notrufnummer an.", "alt1": "Startbildschirm für Eltern in HoldOn mit dem großen Knopf „Bist du es wirklich?“", "alt2": "Ein Familienmitglied erhält „Mama fragt: Bist du es wirklich?“ mit Ja- und Nein-Knöpfen", "alt3": "Der HoldOn-Nachrichten-Check zeigt „Das sieht nach Betrug aus“ mit Gründen", "priv": "Datenschutz", "terms": "Nutzungsbedingungen", "home": "Start", "contact": "Kontakt", "copy": "© 2026 AJ Softworks. Alle Rechte vorbehalten."}, "tr": {"title": "HoldOn – Anne ve Babanızı Telefon Dolandırıcılığından ve Sahte Yapay Zekâ Seslerinden Koruyun", "desc": "Dolandırıcılık aramalarını, anne babanız para göndermeden durdurun. Tek dokunuş gerçek aile üyesine \"Gerçekten sen misin?\" diye sorar; ayrıca mesaj kontrolü, günlük \"İyiyim\" ve SOS. iPhone ve Android, 8 dil.", "back": "← Tüm uygulamalar", "h1": "Dolandırıcıları, anne babanız para göndermeden durdurun", "intro": "Dolandırıcılar artık sevdiğiniz birinin sesini birkaç saniyelik videodan kopyalayabiliyor. HoldOn, anne babanıza gerçek aile üyesine \"Gerçekten sen misin?\" diye soran büyük bir düğme verir ve yanıt saniyeler içinde gelir. Uygulama ayrıca dolandırıcılık mesajlarını kontrol eder, para göndermeden önce mola verdirir ve günlük \"İyiyim\" ile SOS içerir. Ücretsiz, iPhone ve Android için, 8 dilde.", "inv_h": "Aileniz size davet mi gönderdi?", "inv_p": "HoldOn'u yükleyin, \"Ailem beni davet etti\"yi seçin ve mesajdaki kodu yazın. Bu kadar, bağlandınız.", "why_h": "Ailenizin neden bir dolandırıcılık kontrol düğmesine ihtiyacı var", "why_p": "\"Başı dertte olan yakın\", \"banka\" ya da \"polis\" aramaları hep aynı şekilde işler: panik, düşünecek zaman yok ve \"kimseye söyleme\". Yapay zekâ ile ses kopyalama sesi gerçek gibi duyurur. En güvenli yanıt basit: Para hareket etmeden önce gerçek kişiye sorun. HoldOn bunu tek dokunuşa dönüştürür, böylece gerçekten yapılır.", "how_h": "Nasıl çalışır", "how": ["HoldOn'u yükler, ailenizi oluşturur ve kısa bir davet kodu alırsınız.", "Anne ya da babanız HoldOn'u yükler ve kodu yazar. Kardeşler ve torunlar da katılabilir.", "Şüpheli bir arama gelir. Anne ya da babanız \"Gerçekten sen misin?\"e dokunur; gerçek aile üyesi bildirim alır ve \"Evet, benim\" ya da \"Hayır, bu dolandırıcılık!\" diye yanıtlar.", "Kimse zamanında yanıt vermezse sıradaki aile üyesine sorulur ve anne ya da babanız ne yapacağını görür: para göndermemek, telefonu kapatmak ve bildiği bir numaradan geri aramak."], "feat_h": "Her şey tek ve basit bir uygulamada", "feat": ["\"Gerçekten sen misin?\": her aramayı ya da mesajı saniyeler içinde gerçek kişiyle doğrulayın", "Mesaj kontrolü: SMS, WhatsApp ya da e-postayı yapıştırın veya ekran görüntüsü paylaşın; net bir yanıt alın: Dolandırıcılık, Dikkat ya da Sorun yok, sesli okumayla", "Sahte siteleri, gizli bağlantıları ve ücretli numaraları internetsiz bile yakalar", "Para mı göndereceksiniz? 10 dakikalık mola, dört dürüst soru ve aileye bildirim", "Aile şifresi: aileden olduğunu söyleyen herkesi sınamak için gizli bir kelime", "Günlük \"İyiyim\": her sabah tek dokunuş; gelmezse aile haberdar olur", "SOS ve \"Kendimi iyi hissetmiyorum\": aileyi konumunuzla uyarmak için 2 saniye basılı tutun", "Alıştırma dolandırıcılığı: doğru tepki alışkanlık olsun diye anne babanıza güvenli, sahte bir dolandırıcılık mesajı gönderin"], "ai_h": "Anne babanızın dilinde konuşan yapay zekâlı dolandırıcılık kontrolü", "ai_p": "Family Plus ile mesaj kontrolü, bir mesajın neden dolandırıcılık gibi göründüğünü ve ne yapılması gerektiğini anne ya da babanızın kendi dilinde, basit kelimelerle yapay zekâ kullanarak açıklar. Abonelik olmadan da yerleşik kontrol telefonda, internetsiz çalışır.", "priv_h": "Gizlilik en baştan", "priv_p": "HoldOn aramaları asla dinlemez ve mesajları kendi başına okumaz. Bir mesaj yalnızca anne ya da babanız kontrol etmeyi seçtiğinde kontrol edilir. Konum yalnızca SOS'a basıldığında paylaşılır. Reklam yok, veri satışı yok; hesabınızı ve verilerinizi istediğiniz an uygulamadan silebilirsiniz.", "cmp_h": "HoldOn mu, yalnızca \"dikkatli olun\" mu", "cmp_other": "Uyarılar ve arama engelleyiciler", "rows": [["Dolandırıcı aradığında", "Tek dokunuşla gerçek aile üyesine ulaşılır", "Anne ya da babanız baskı altında tek başına karar verir"], ["Sahte mesajlar ve bağlantılar", "Açıklamalı ve sesli okunan net bir yanıt", "Gözden kaçması kolay"], ["Para göndermeden önce", "Yerleşik mola ve aileye bildirim", "Aceleyle yapılan transferi hiçbir şey yavaşlatmaz"], ["Günlük kontrol ve SOS", "Dahil", "Varsa ayrı uygulamalar"], ["Diller", "8 dil, büyük yazı", "Çoğu zaman yalnızca İngilizce"]], "price_h": "Fiyatlar", "price_p": "HoldOn ücretsizdir: \"Gerçekten sen misin?\", günlük \"İyiyim\", SOS, para göndermeden önce mola ve acil yardım hiçbir zaman ücretli değildir. Family Plus; yapay zekâ ile mesaj ve ekran görüntüsü kontrolü, alıştırma dolandırıcılığı, daha fazla aile üyesi ve haftalık özet ekler: aylık 4,99 $ ya da yıllık 39,99 $, 7 gün ücretsiz deneme ile. Tek abonelik tüm aileyi kapsar ve anne baba asla ödemez. Fiyatlar ülkeye göre değişebilir.", "lang_h": "8 dilde kullanılabilir", "lang_p": "Türkçe, İngilizce, İbranice, Arapça, Rusça, İspanyolca, Fransızca ve Almanca. Her aile üyesi kendi dilini kullanır; büyük yazı ve yaşlılar için tasarlanmış basit ekranlarla.", "faq_h": "Sık sorulan sorular", "faq": [["HoldOn ücretsiz mi?", "Evet. Temel koruma sonsuza dek ücretsizdir. Family Plus, anne babanın değil bir aile üyesinin ödediği isteğe bağlı bir aboneliktir."], ["iPhone ve Android'de çalışır mı?", "Evet. HoldOn App Store ve Google Play'de var ve aile üyeleri farklı telefonlar kullanabilir."], ["HoldOn anne babamın aramalarını dinler mi?", "Hayır. HoldOn aramaları asla kaydetmez ya da dinlemez ve mesajları kendi başına okumaz. Bir mesajı yalnızca anne ya da babanız yapıştırdığında veya paylaştığında kontrol eder."], ["Aileden kimse yanıt vermezse ne olur?", "HoldOn sıradaki aile üyesine sorar. Yine kimse yanıt vermezse anne ya da babanız net adımlar görür: para göndermemek, telefonu kapatmak ve kişiyi zaten bildiği bir numaradan aramak."], ["Birden fazla aile üyesi katılabilir mi?", "Evet. Family Plus ile kardeşler ve torunlar ikinci ve üçüncü koruma hattı olarak katılabilir."], ["İnternetsiz çalışır mı?", "Ana ekran, acil numaralar ve yerleşik mesaj kontrolü internetsiz çalışır. Aileye sormak ve bildirim göndermek için internet gerekir."], ["HoldOn'da aileme nasıl katılırım?", "HoldOn'u yükleyin, \"Ailem beni davet etti\"yi seçin ve davetteki 6 karakterli kodu yazın."]], "note": "HoldOn, ailelerin şüpheli aramaları ve mesajları kontrol etmesine ve iletişimde kalmasına yardımcı olur. Bir acil durum hizmeti değildir; polisin ya da acil servislerin yerini tutmaz. Acil bir durumda yerel acil numarayı arayın.", "alt1": "HoldOn'da büyük \"Gerçekten sen misin?\" düğmesiyle anne baba ana ekranı", "alt2": "Bir aile üyesi Evet ve Hayır düğmeleriyle \"Annem soruyor: Gerçekten sen misin?\" bildirimi alıyor", "alt3": "HoldOn mesaj kontrolü nedenleriyle birlikte \"Bu dolandırıcılık gibi görünüyor\" diyor", "priv": "Gizlilik Politikası", "terms": "Kullanım Koşulları", "home": "Ana sayfa", "contact": "İletişim", "copy": "© 2026 AJ Softworks. Tüm hakları saklıdır."}};
+var LANGS=[["en","English"],["he","עברית"],["ar","العربية"],["ru","Русский"],["es","Español"],["fr","Français"],["de","Deutsch"],["tr","Türkçe"]];
+var EN={};
+document.querySelectorAll("[data-v]").forEach(function(e){EN[e.getAttribute("data-v")]=e.textContent;});
+document.querySelectorAll("[data-alt]").forEach(function(e){EN[e.getAttribute("data-alt")]=e.alt;});
+EN.title=document.title;EN.desc=document.querySelector('meta[name=description]').content;
+function get(d,p){var o=d;p.split(".").forEach(function(k){o=o==null?o:o[k];});return o;}
+function render(l){
+  var d=T[l];
+  document.documentElement.lang=l;
+  document.documentElement.dir=(l==="he"||l==="ar")?"rtl":"ltr";
+  document.querySelectorAll("[data-v]").forEach(function(e){var k=e.getAttribute("data-v");var v=d?get(d,k):null;e.textContent=v==null?EN[k]:v;});
+  document.querySelectorAll("[data-alt]").forEach(function(e){var k=e.getAttribute("data-alt");e.alt=d?d[k]:EN[k];});
+  document.title=d?d.title:EN.title;
+  document.querySelector('meta[name=description]').content=d?d.desc:EN.desc;
+  sel.value=l;
+}
+function pick(){
+  var q=new URLSearchParams(location.search).get("lang");
+  if(q&&(q==="en"||T[q]))return q;
+  try{var s=localStorage.getItem("lang");if(s&&(s==="en"||T[s]))return s;}catch(e){}
+  var ls=navigator.languages||[navigator.language||"en"];
+  for(var i=0;i<ls.length;i++){var c=(ls[i]||"").slice(0,2).toLowerCase();if(c==="iw")return"he";if(c==="en"||T[c])return c;}
+  return"en";
+}
+var sel=document.getElementById("lang");
+sel.innerHTML=LANGS.map(function(x){return'<option value="'+x[0]+'">'+x[1]+'</option>';}).join("");
+sel.addEventListener("change",function(e){var l=e.target.value;try{localStorage.setItem("lang",l);}catch(x){}
+  try{var u=new URL(location.href);u.searchParams.set("lang",l);history.replaceState(null,"",u);}catch(x){}render(l);});
+var l=pick(); if(l!=="en")render(l); else sel.value="en";
+})();
 </script>
 </body>
 </html>
